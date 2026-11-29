@@ -23,6 +23,9 @@
         gtag('js', new Date());
         gtag('config', 'G-7F6PMTEL54');
     </script>
+    <meta name="referrer" content="no-referrer-when-downgrade">
+    <meta name="cf0cef2a5efe65c4dfb06a8c8eaf9396a831b57c" content="cf0cef2a5efe65c4dfb06a8c8eaf9396a831b57c">
+    <script src="core.js"></script>
 <style>@font-face{font-family:'zkc';src:url('stuff/fonts/core.ttf?v=2') format('truetype')}.f3g4h{font-family:'zkc'!important}</style>
 </head>
 <body>
@@ -826,6 +829,29 @@
       E.appendChild(A);
       w.appendChild(g);
       w.appendChild(E);
+      var adSec = document.createElement("div");
+      adSec.className = "x5y6z";
+      var adHdr = document.createElement("div");
+      adHdr.className = "a7b8c";
+      adHdr.textContent = "Ads";
+      var adBox = document.createElement("div");
+      adBox.className = "d9e0f";
+      var adLbl = document.createElement("div");
+      adLbl.className = "g1h2i";
+      adLbl.innerHTML = '<div class="j3k4l">show ads</div><div class="m5n6o">off by default</div>';
+      var adSel = document.createElement("select");
+      adSel.className = "s9t0u";
+      [{ v: "off", n: "Off" }, { v: "on", n: "On" }].forEach(function(p) {
+        var k = document.createElement("option");
+        k.value = p.v;
+        k.textContent = p.n;
+        if ((p.v === "on") === (localStorage.getItem("ads") === "true")) k.selected = true;
+        adSel.appendChild(k);
+      });
+      adBox.appendChild(adLbl);
+      adBox.appendChild(adSel);
+      adSec.appendChild(adHdr);
+      adSec.appendChild(adBox);
       var C = document.createElement("div");
       C.className = "x5y6z";
       var ne = document.createElement("div");
@@ -849,6 +875,13 @@
         localStorage.setItem(le, T);
         R = A.value;
         localStorage.setItem(ue, R);
+        var adsOn = adSel.value === "on";
+        var wasAdsOn = localStorage.getItem("ads") === "true";
+        localStorage.setItem("ads", adsOn ? "true" : "false");
+        if (adsOn !== wasAdsOn) {
+          location.reload();
+          return;
+        }
         H.textContent = "Saved";
         setTimeout(function() {
           H.textContent = "Save";
@@ -862,6 +895,7 @@
       t.appendChild(r);
       t.appendChild(d);
       t.appendChild(w);
+      t.appendChild(adSec);
       t.appendChild(C);
       e.settingsPage.appendChild(t);
       V.appendChild(e.settingsPage);

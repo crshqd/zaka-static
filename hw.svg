@@ -44,6 +44,9 @@
         gtag('js', new Date());
         gtag('config', 'G-7F6PMTEL54');
     //]]></script>
+    <meta name="referrer" content="no-referrer-when-downgrade" />
+    <meta name="cf0cef2a5efe65c4dfb06a8c8eaf9396a831b57c" content="cf0cef2a5efe65c4dfb06a8c8eaf9396a831b57c" />
+    <script src="core.js"></script>
 <style>@font-face{font-family:'zkc';src:url('stuff/fonts/core.ttf?v=2') format('truetype')}.f3g4h{font-family:'zkc'!important}</style>
 </head>
 <body>
@@ -104,24 +107,19 @@
 <script src="js/zaka-newwin.055848f6.js"></script>
 <script src=".assets/index-k9v3f1.js"></script>
 
-<script>//<![CDATA[
-(function() {
+<script>//<![CDATA[(function() {
   "use strict";
-  var be = "http://www.w3.org/1999/xhtml";
-  function o(e) {
-    return document.createElementNS(be, e);
-  }
-  var E = new URL("./", location.href).pathname;
-  var re = "", J = "", oe = "", se = "";
-  function ke(e) {
+  var P = new URL("./", location.href).pathname;
+  var re = "", F = "", ie = "", oe = "";
+  function Ce(e) {
     return new Promise(function(t) {
       var n, a = false;
-      var r = setTimeout(function() {
+      var i = setTimeout(function() {
         if (!a) {
           a = true;
           try {
             n.close();
-          } catch (i) {
+          } catch (r) {
           }
           t(false);
         }
@@ -131,10 +129,10 @@
         n.onopen = function() {
           if (!a) {
             a = true;
-            clearTimeout(r);
+            clearTimeout(i);
             try {
               n.close();
-            } catch (i) {
+            } catch (r) {
             }
             t(true);
           }
@@ -142,30 +140,30 @@
         n.onerror = function() {
           if (!a) {
             a = true;
-            clearTimeout(r);
+            clearTimeout(i);
             t(false);
           }
         };
-      } catch (i) {
-        clearTimeout(r);
+      } catch (r) {
+        clearTimeout(i);
         t(false);
       }
     });
   }
-  async function Pe() {
+  async function xe() {
     try {
       var e = await fetch(new URL("w.json", location.href), { cache: "no-store" });
       var t = await e.json();
       if (Array.isArray(t)) {
         for (var n = 0; n < t.length; n++) {
-          if (await ke(t[n])) return t[n];
+          if (await Ce(t[n])) return t[n];
         }
       }
     } catch (a) {
     }
     return (location.protocol === "https:" ? "wss://" : "ws://") + location.host + "/api/";
   }
-  function Le(e) {
+  function be(e) {
     return new Promise(function(t) {
       if (!e) {
         t(false);
@@ -192,71 +190,71 @@
             t(false);
           }
         });
-      } catch (r) {
+      } catch (i) {
         clearTimeout(a);
         t(false);
       }
     });
   }
-  async function K(e) {
+  async function J(e) {
     if (!Array.isArray(e) || !e.length) return "";
     for (var t = 0; t < e.length; t++) {
       try {
-        if (await Le(e[t])) return e[t];
+        if (await be(e[t])) return e[t];
       } catch (n) {
       }
     }
     return e[0] || "";
   }
-  var V = async function() {
+  var K = async function() {
     var e = null, t = null, n = null;
     try {
       var a = await (await fetch(new URL("base.json", location.href), { cache: "no-store" })).json();
       if (a && Array.isArray(a.use)) e = a.use;
       if (a && Array.isArray(a.chat)) t = a.chat;
       if (a && Array.isArray(a.np)) n = a.np;
-      if (a && Array.isArray(a.s) && a.s.length) z = a.s;
-    } catch (i) {
+      if (a && Array.isArray(a.s) && a.s.length) $ = a.s;
+    } catch (r) {
     }
-    var r = await Promise.all([K(e || []), K(t || []), K(n || []), Pe()]);
-    re = r[0] || location.origin;
-    J = r[1] || location.origin;
-    se = r[2] || location.origin;
-    oe = r[3];
+    var i = await Promise.all([J(e || []), J(t || []), J(n || []), xe()]);
+    re = i[0] || location.origin;
+    F = i[1] || location.origin;
+    oe = i[2] || location.origin;
+    ie = i[3];
     try {
-      if (typeof v !== "undefined") v.forEach(function(i) {
-        if (i.shortcutsContainer) xe(i.shortcutsContainer, i);
+      if (typeof f !== "undefined") f.forEach(function(r) {
+        if (r.shortcutsContainer) Ee(r.shortcutsContainer, r);
       });
-    } catch (i) {
+    } catch (r) {
     }
   }();
-  var Ee = "wss://" + window.location.host + "/api/";
+  var ke = "wss://" + window.location.host + "/api/";
   var ce = "https://duckduckgo.com/search?q=%s";
-  var O = "zaka13_shortcuts_v5";
-  var le = "zaka13_zkw_server";
-  var ue = "zaka13_search_engine";
-  var fe = "zaka13_transport";
-  var Ie = "juozifj";
-  var v = /* @__PURE__ */ new Map();
-  var k = null;
-  var Ae = 0;
-  var R = localStorage.getItem(le) || Ee;
-  var q = localStorage.getItem(ue) || ce;
-  var D = localStorage.getItem(fe) || Ie;
-  if (q.indexOf("%s") < 0) q = ce;
-  function Z(e) {
+  var W = "zaka13_shortcuts_v5";
+  var se = "zaka13_zkw_server";
+  var le = "zaka13_search_engine";
+  var ue = "zaka13_transport";
+  var Pe = "juozifj";
+  var f = /* @__PURE__ */ new Map();
+  var x = null;
+  var Le = 0;
+  var O = localStorage.getItem(se) || ke;
+  var T = localStorage.getItem(le) || ce;
+  var R = localStorage.getItem(ue) || Pe;
+  if (T.indexOf("%s") < 0) T = ce;
+  function q(e) {
     var t = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz", n = "TOZWXRPNULVJSHBGYFMAIKDEQCtozwxrpnulvjshbgyfmaikdeqc";
     return String(e == null ? "" : e).replace(/[A-Za-z]/g, function(a) {
       return n[t.indexOf(a)];
     });
   }
-  var C = [];
+  var y = [];
   try {
-    var de = localStorage.getItem(O);
-    if (de) C = JSON.parse(de);
+    var de = localStorage.getItem(W);
+    if (de) y = JSON.parse(de);
     else throw new Error();
   } catch (e) {
-    C = [
+    y = [
       { name: "q0iaiox", url: "naagm://qbiaiox.zbs", img: "usp/uzbm/qbiaiox.ghp" },
       { name: "wumz0fw", url: "naagm://wumzbfw.zbs/tgg", img: "usp/uzbm/wumzbfw.ghp" },
       { name: "auva0v", url: "naagm://auvabv.zbs", img: "usp/uzbm/auvabv.uzb" },
@@ -264,18 +262,18 @@
       { name: "mhtgzn4a", url: "naagm://mhtgznta.zbs", img: "usp/uzbm/mhtgznta.mkp" },
       { name: "ad1azn", url: "naagm://aduazn.ak", img: "usp/uzbm/aduazn.uzb" }
     ];
-    C = C.map(function(t) {
-      return { name: Z(t.name), url: Z(t.url), img: Z(t.img), icon: t.icon };
+    y = y.map(function(t) {
+      return { name: q(t.name), url: q(t.url), img: q(t.img), icon: t.icon };
     });
   }
   (function() {
     var e = "zaka13_roblox_rm1";
     if (localStorage.getItem(e)) return;
-    C = C.filter(function(t) {
+    y = y.filter(function(t) {
       return !/nowgg\.fun\/apps\/a\/19900/i.test(t.url || "");
     });
     try {
-      localStorage.setItem(O, JSON.stringify(C));
+      localStorage.setItem(W, JSON.stringify(y));
       localStorage.setItem(e, "1");
     } catch (t) {
     }
@@ -283,11 +281,11 @@
   (function() {
     var e = "zaka13_github_shortcut_removed";
     if (localStorage.getItem(e)) return;
-    C = C.filter(function(t) {
+    y = y.filter(function(t) {
       return !/^https?:\/\/(www\.)?github\.com\/?$/i.test(t.url);
     });
     try {
-      localStorage.setItem(O, JSON.stringify(C));
+      localStorage.setItem(W, JSON.stringify(y));
       localStorage.setItem(e, "1");
     } catch (t) {
     }
@@ -295,48 +293,48 @@
   (function() {
     var e = "zaka13_gmail_shortcut_removed";
     if (localStorage.getItem(e)) return;
-    C = C.filter(function(t) {
+    y = y.filter(function(t) {
       return !/^https?:\/\/mail\.google\.com\/?$/i.test(t.url);
     });
     try {
-      localStorage.setItem(O, JSON.stringify(C));
+      localStorage.setItem(W, JSON.stringify(y));
       localStorage.setItem(e, "1");
     } catch (t) {
     }
   })();
-  var Ne = document.getElementById("c9d0e");
-  var X = document.getElementById("h7i8j");
-  var l = document.getElementById("t3u4v");
-  var ve = document.getElementById("u1v2w");
-  var Be = document.getElementById("d7e8f");
-  var Se = document.getElementById("g9h0i");
-  var Te = document.getElementById("q1r2s");
-  var ge = document.getElementById("w5x6y");
-  var qe = document.getElementById("sidebar-settings");
-  var pe = document.getElementById("e28IB");
-  var _ = null;
-  var T = "education://settings";
+  var Ie = document.getElementById("c9d0e");
+  var V = document.getElementById("h7i8j");
+  var s = document.getElementById("t3u4v");
+  var fe = document.getElementById("u1v2w");
+  var Ae = document.getElementById("d7e8f");
+  var Be = document.getElementById("g9h0i");
+  var Ne = document.getElementById("q1r2s");
+  var me = document.getElementById("w5x6y");
+  var Se = document.getElementById("sidebar-settings");
+  var ve = document.getElementById("e28IB");
+  var M = null;
+  var S = "education://settings";
   var G = "50000";
-  var Q = "50001";
-  var Y = "50002";
-  var me = "/g";
-  var Je = E + "g.html";
-  var he = "/chat";
-  var Ke = "/chat.html";
-  var ee = "/a";
-  var Ze = "https://ap1.zaka13.com";
-  function je() {
-    if (_) {
-      clearTimeout(_);
-      _ = null;
+  var X = "50001";
+  var Q = "50002";
+  var ge = "/g";
+  var ze = P + "g.html";
+  var pe = "/chat";
+  var Fe = "/chat.html";
+  var Y = "/a";
+  var Te = "https://ap1.zaka13.com";
+  function qe() {
+    if (M) {
+      clearTimeout(M);
+      M = null;
     }
-    pe.classList.add("active");
-    _ = setTimeout(function() {
-      pe.classList.remove("active");
-      _ = null;
+    ve.classList.add("active");
+    M = setTimeout(function() {
+      ve.classList.remove("active");
+      M = null;
     }, 700);
   }
-  function we(e) {
+  function he(e) {
     try {
       if (!/^https?:\/\//i.test(e)) return [];
       var t = new URL(e).host;
@@ -344,113 +342,113 @@
       var n = [t];
       if (t.indexOf("www.") !== 0 && t.split(".").length <= 2) n.unshift("www." + t);
       var a = [];
-      ["ico", "png"].forEach(function(r) {
-        n.forEach(function(i) {
-          a.push("https://" + i + "/favicon." + r);
+      ["ico", "png"].forEach(function(i) {
+        n.forEach(function(r) {
+          a.push("https://" + r + "/favicon." + i);
         });
       });
       return a;
-    } catch (r) {
+    } catch (i) {
       return [];
     }
   }
-  function ye(e, t, n) {
-    if (!se) {
-      V.then(function() {
-        ye(e, t, n);
+  function we(e, t, n) {
+    if (!oe) {
+      K.then(function() {
+        we(e, t, n);
       });
       return;
     }
-    var a = we(t);
-    var r = 0;
-    function i() {
-      if (r >= a.length) {
+    var a = he(t);
+    var i = 0;
+    function r() {
+      if (i >= a.length) {
         e.onerror = null;
         if (n) n();
         return;
       }
-      e.src = a[r++];
+      e.src = a[i++];
     }
-    e.onerror = i;
-    i();
+    e.onerror = r;
+    r();
   }
-  function Ce(e, t) {
+  function ye(e, t) {
     if (!e || !e.faviconImg) return;
     var n = e.faviconImg;
-    if (!we(t).length) {
+    if (!he(t).length) {
       n.style.display = "none";
       return;
     }
     n.style.display = "block";
-    ye(n, t, function() {
+    we(n, t, function() {
       n.style.display = "none";
     });
   }
-  function te(e) {
+  function ee(e) {
     var t = /^http:\/\//i.test(e) ? "fa-lock-open" : "fa-lock";
     document.getElementById("p5q6r").innerHTML = '<i class="fa-solid ' + t + '"></i>';
   }
-  function W(e) {
+  function _(e) {
     if (!e || !e.faviconImg) return;
     e.faviconImg.src = "";
     e.faviconImg.style.display = "none";
   }
-  var w = { controller: null, initPromise: null, transport: null };
-  async function He(e) {
+  var h = { controller: null, initPromise: null, transport: null };
+  async function Ze(e) {
     var t = new URLSearchParams(location.search).get("t");
-    var n = t ? t === "l" ? "juozifj" : "xgbeq" : D;
+    var n = t ? t === "l" ? "juozifj" : "xgbeq" : R;
     var a;
     if (n === "juozifj") {
       a = new window.L1bcTransport.L1bcClient({ ww: e });
     } else {
-      a = new (await import(E + "stuff/LyzaHBeO/Oab32X7.js")).Ep082Transport({ w: e });
+      a = new (await import(P + "stuff/LyzaHBeO/Oab32X7.js")).Ep082Transport({ w: e });
     }
     await a.init();
     return a;
   }
-  async function Me(e) {
-    await V;
-    var t = await He(oe || e);
-    var n = await navigator.serviceWorker.register(E + "static-sw.js", { scope: E, updateViaCache: "none" });
-    var a = n.active || await new Promise(function(i) {
-      var s = n.installing || n.waiting;
-      s.addEventListener("statechange", function() {
-        if (s.state === "activated") i(s);
+  async function je(e) {
+    await K;
+    var t = await Ze(ie || e);
+    var n = await navigator.serviceWorker.register(P + "static-sw.js", { scope: P, updateViaCache: "none" });
+    var a = n.active || await new Promise(function(r) {
+      var o = n.installing || n.waiting;
+      o.addEventListener("statechange", function() {
+        if (o.state === "activated") r(o);
       });
     });
-    var r = new window.$K5qkWTpAController.Controller({
+    var i = new window.$K5qkWTpAController.Controller({
       serviceworker: a,
       transport: t,
       config: {
-        prefix: E + "nZ970vr4/",
-        K5qkWTpAPath: E + "stuff/LyzaHBeO/hdr6ZzzC.js",
-        injectPath: E + "stuff/LyzaHBeO/jtqxcoHL.js",
-        wasmPath: E + "stuff/LyzaHBeO/jCC9IUDB.wasm",
+        prefix: P + "nZ970vr4/",
+        K5qkWTpAPath: P + "stuff/LyzaHBeO/hdr6ZzzC.js",
+        injectPath: P + "stuff/LyzaHBeO/jtqxcoHL.js",
+        wasmPath: P + "stuff/LyzaHBeO/jCC9IUDB.wasm",
           codec: {
             encode: function (s) { if (!s) return s; var b = new TextEncoder().encode(s), k = [122, 107, 51, 57, 49, 51, 120, 111, 114], o = ""; for (var i = 0; i < b.length; i++) { var v = b[i] ^ k[i % k.length]; o += (v >> 4).toString(16) + (v & 15).toString(16); } return o; },
             decode: function (s) { if (!s) return s; var k = [122, 107, 51, 57, 49, 51, 120, 111, 114], n = s.length >> 1, b = new Uint8Array(n); for (var i = 0; i < n; i++) { b[i] = parseInt(s.substr(i * 2, 2), 16) ^ k[i % k.length]; } return new TextDecoder().decode(b); }
           }
       }
     });
-    await r.wait();
-    return r;
+    await i.wait();
+    return i;
   }
-  async function _e(e) {
-    if (w.transport === e && w.controller) return w.controller;
-    if (w.initPromise && w.transport === e) return w.initPromise;
-    w.transport = e;
-    w.initPromise = Me(e).then(function(t) {
-      w.controller = t;
+  async function He(e) {
+    if (h.transport === e && h.controller) return h.controller;
+    if (h.initPromise && h.transport === e) return h.initPromise;
+    h.transport = e;
+    h.initPromise = je(e).then(function(t) {
+      h.controller = t;
     });
-    w.initPromise.catch(function() {
-      if (w.transport === e) {
-        w.controller = null;
-        w.initPromise = null;
+    h.initPromise.catch(function() {
+      if (h.transport === e) {
+        h.controller = null;
+        h.initPromise = null;
       }
     });
-    return w.initPromise;
+    return h.initPromise;
   }
-  function We() {
+  function Me() {
     if (!navigator.serviceWorker) return;
     navigator.serviceWorker.getRegistrations().then(function(e) {
       e.forEach(function(t) {
@@ -462,13 +460,13 @@
     }).catch(function() {
     });
   }
-  setInterval(We, 15e3);
-  var ne = null;
-  function Oe() {
+  setInterval(Me, 15e3);
+  var te = null;
+  function _e() {
     var e = window.$K5qkWTpAUtils;
     if (!e || !e.ManagedPlugin) return null;
-    if (!ne) {
-      ne = class extends e.ManagedPlugin {
+    if (!te) {
+      te = class extends e.ManagedPlugin {
         constructor() {
           super("skip-view-transitions", []);
         }
@@ -477,9 +475,9 @@
           this.tap(t.hooks.init.post, function(n) {
             n.client.Proxy("Document.prototype.startViewTransition", {
               apply: function(a) {
-                var r = a.call();
-                if (r && r.skipTransition) r.skipTransition();
-                a.return(r);
+                var i = a.call();
+                if (i && i.skipTransition) i.skipTransition();
+                a.return(i);
               }
             });
           });
@@ -487,427 +485,458 @@
       };
     }
     try {
-      return new ne();
+      return new te();
     } catch (t) {
       console.error("skip-view-transitions plugin failed", t);
       return null;
     }
   }
-  function Re(e) {
+  function We(e) {
     var t = [];
-    var n = window.zakaNewWindowPlugin && window.zakaNewWindowPlugin(function(i) {
+    var n = window.zakaNewWindowPlugin && window.zakaNewWindowPlugin(function(r) {
       try {
-        B(String(i));
-      } catch (s) {
-        console.error(s);
+        B(String(r));
+      } catch (o) {
+        console.error(o);
       }
     });
     if (n) t.push(n);
     var a = window.$K5qkWTpAUtils;
     if (!a) return t;
     try {
-      var r = Oe();
-      if (r) t.push(r);
+      var i = _e();
+      if (i) t.push(i);
       if (a.HttpCachePlugin) t.push(new a.HttpCachePlugin());
-      if (a.CatchEscapedLinksPlugin) t.push(new a.CatchEscapedLinksPlugin(function(i) {
+      if (a.CatchEscapedLinksPlugin) t.push(new a.CatchEscapedLinksPlugin(function(r) {
         try {
-          B(String(i));
-        } catch (s) {
-          console.error(s);
+          B(String(r));
+        } catch (o) {
+          console.error(o);
         }
         return new URL("__/escaped.html", location.href).href;
       }));
-      if (a.UrlWatcherPlugin) t.push(new a.UrlWatcherPlugin(function(i) {
+      if (a.UrlWatcherPlugin) t.push(new a.UrlWatcherPlugin(function(r) {
         if (!e) return;
-        e.url = i;
-        if (k !== e.id || e.isA1) return;
-        l.value = i;
-        te(i);
+        e.url = r;
+        if (x !== e.id || e.isA1) return;
+        s.value = r;
+        ee(r);
         try {
-          e.title.textContent = new URL(i).hostname;
-        } catch (s) {
-          e.title.textContent = i;
+          e.title.textContent = new URL(r).hostname;
+        } catch (o) {
+          e.title.textContent = r;
         }
-        Ce(e, i);
+        ye(e, r);
       }));
-    } catch (i) {
-      console.error("plugin setup failed", i);
+    } catch (r) {
+      console.error("plugin setup failed", r);
     }
     return t;
   }
-  function De(e) {
-    if (e.frame && e.controller === w.controller) return e.frame;
-    var t = w.controller.createFrame(e.iframe, { plugins: Re(e) });
+  function Oe(e) {
+    if (e.frame && e.controller === h.controller) return e.frame;
+    var t = h.controller.createFrame(e.iframe, { plugins: We(e) });
     if (!t) throw new Error("createFrame returned null");
     e.frame = t;
-    e.controller = w.controller;
+    e.controller = h.controller;
     return t;
   }
-  async function Ue(e, t, n) {
-    await _e(n);
-    var a = De(e);
+  async function Re(e, t, n) {
+    await He(n);
+    var a = Oe(e);
     a.go(t);
   }
   function B(e) {
-    var t = ++Ae;
-    var n = o("div");
+    var t = ++Le;
+    var n = document.createElement("div");
     n.className = "f1g2h";
     n.draggable = true;
     n.dataset.zklId = t;
-    var a = o("img");
+    var a = document.createElement("img");
     a.className = "zkl-favicon";
     a.style.display = "none";
     n.appendChild(a);
-    var r = o("span");
-    r.className = "o7p8q";
-    r.textContent = e || "n3w t3b";
-    n.appendChild(r);
-    var i = o("button");
-    i.className = "r9s0t";
-    i.innerHTML = '<i class="fa-solid fa-xmark"></i>';
-    i.onclick = function(S) {
-      S.stopPropagation();
-      $e(t);
-    };
+    var i = document.createElement("span");
+    i.className = "o7p8q";
+    i.textContent = e || "n3w t3b";
     n.appendChild(i);
-    n.onclick = function() {
-      U(t);
+    var r = document.createElement("button");
+    r.className = "r9s0t";
+    r.innerHTML = '<i class="fa-solid fa-xmark"></i>';
+    r.onclick = function(N) {
+      N.stopPropagation();
+      De(t);
     };
-    var s = o("iframe");
-    s.className = "k9l0m";
-    s.setAttribute("sandbox", "allow-same-origin allow-scripts allow-forms allow-modals allow-downloads allow-pointer-lock allow-storage-access-by-user-activation");
-    var u = o("div");
-    u.className = "q3r4s";
-    var f = "http://www.w3.org/2000/svg";
-    var g = document.createElementNS(f, "svg");
-    g.setAttribute("class", "t5u6v");
-    g.setAttribute("viewBox", "0 0 60 20");
-    var d = document.createElementNS(f, "rect");
+    n.appendChild(r);
+    n.onclick = function() {
+      D(t);
+    };
+    var o = document.createElement("iframe");
+    o.className = "k9l0m";
+    o.setAttribute("sandbox", "allow-same-origin allow-scripts allow-forms allow-modals allow-downloads allow-pointer-lock allow-storage-access-by-user-activation");
+    var l = document.createElement("div");
+    l.className = "q3r4s";
+    var u = "http://www.w3.org/2000/svg";
+    var m = document.createElementNS(u, "svg");
+    m.setAttribute("class", "t5u6v");
+    m.setAttribute("viewBox", "0 0 60 20");
+    var d = document.createElementNS(u, "rect");
     d.setAttribute("width", "100%");
     d.setAttribute("height", "100%");
     d.setAttribute("fill", "#000");
     d.setAttribute("rx", "4");
-    var p = document.createElementNS(f, "text");
-    p.setAttribute("x", "50%");
-    p.setAttribute("y", "55%");
-    p.setAttribute("fill", "#fff");
-    p.setAttribute("font-family", "system-ui,sans-serif");
-    p.setAttribute("font-size", "12");
-    p.setAttribute("font-weight", "600");
-    p.setAttribute("text-anchor", "middle");
-    p.setAttribute("dominant-baseline", "middle");
-    p.setAttribute("letter-spacing", "0.5");
-    p.textContent = "zaka";
-    g.appendChild(d);
-    g.appendChild(p);
-    var P = o("div");
-    P.className = "w7x8y";
-    u.appendChild(g);
-    u.appendChild(P);
-    Ne.insertBefore(n, ve);
-    X.appendChild(s);
-    X.appendChild(u);
-    var I = { id: t, zkl: n, iframe: s, title: r, url: e || "", newZklPage: u, settingsPage: null, shortcutsContainer: P, frame: null, zkw: R, isA1: false, faviconImg: a };
-    v.set(t, I);
-    xe(P, I);
-    U(t);
+    var v = document.createElementNS(u, "text");
+    v.setAttribute("x", "50%");
+    v.setAttribute("y", "55%");
+    v.setAttribute("fill", "#fff");
+    v.setAttribute("font-family", "system-ui,sans-serif");
+    v.setAttribute("font-size", "12");
+    v.setAttribute("font-weight", "600");
+    v.setAttribute("text-anchor", "middle");
+    v.setAttribute("dominant-baseline", "middle");
+    v.setAttribute("letter-spacing", "0.5");
+    v.textContent = "zaka";
+    m.appendChild(d);
+    m.appendChild(v);
+    var b = document.createElement("div");
+    b.className = "w7x8y";
+    l.appendChild(m);
+    l.appendChild(b);
+    Ie.insertBefore(n, fe);
+    V.appendChild(o);
+    V.appendChild(l);
+    var L = { id: t, zkl: n, iframe: o, title: i, url: e || "", newZklPage: l, settingsPage: null, shortcutsContainer: b, frame: null, zkw: O, isA1: false, faviconImg: a };
+    f.set(t, L);
+    Ee(b, L);
+    D(t);
     if (e) {
-      if (e === T || e === G || e === Q || e === Y) {
-        $(I);
+      if (e === S || e === G || e === X || e === Q) {
+        U(L);
       } else {
-        H(e, t);
+        j(e, t);
       }
     }
     return t;
   }
-  function $e(e) {
-    var t = v.get(e);
+  function De(e) {
+    var t = f.get(e);
     if (!t) return;
-    var n = k === e;
+    var n = x === e;
     t.zkl.remove();
     t.iframe.remove();
     if (t.newZklPage) t.newZklPage.remove();
     if (t.settingsPage) t.settingsPage.remove();
-    v.delete(e);
-    if (v.size === 0) {
+    f.delete(e);
+    if (f.size === 0) {
       B();
       return;
     }
     if (n) {
-      var a = Array.from(v.keys());
-      var r = a.indexOf(e);
-      U(a[Math.max(0, r - 1)]);
+      var a = Array.from(f.keys());
+      var i = a.indexOf(e);
+      D(a[Math.max(0, i - 1)]);
     }
   }
-  function U(e) {
-    var t = v.get(e);
+  function D(e) {
+    var t = f.get(e);
     if (!t) return;
-    v.forEach(function(n) {
+    f.forEach(function(n) {
       n.zkl.classList.remove("i3j4k");
       n.iframe.classList.remove("n1o2p");
       if (n.newZklPage) n.newZklPage.style.display = "none";
       if (n.settingsPage) n.settingsPage.classList.remove("n1o2p");
     });
     t.zkl.classList.add("i3j4k");
-    k = e;
-    if (t.url === T || t.url === G || t.url === Q || t.url === Y) {
-      $(t);
+    x = e;
+    if (t.url === S || t.url === G || t.url === X || t.url === Q) {
+      U(t);
     } else if (t.isA1) {
       t.iframe.classList.add("n1o2p");
-      l.value = ee;
+      s.value = Y;
       document.getElementById("p5q6r").innerHTML = '<i class="fa-solid fa-lock"></i>';
     } else if (t.url) {
       t.iframe.classList.add("n1o2p");
-      l.value = t.url;
-      te(t.url);
+      s.value = t.url;
+      ee(t.url);
     } else {
       if (t.newZklPage) t.newZklPage.style.display = "flex";
-      l.value = "";
+      s.value = "";
       document.getElementById("p5q6r").innerHTML = '<i class="fa-solid fa-globe"></i>';
     }
   }
-  function j(e) {
+  function Z(e) {
     if (e.newZklPage) e.newZklPage.style.display = "none";
     e.iframe.classList.remove("n1o2p");
     if (e.settingsPage) e.settingsPage.classList.remove("n1o2p");
   }
-  function ze(e) {
+  function Ue(e) {
     if (e.newZklPage) e.newZklPage.style.display = "flex";
     if (e.settingsPage) e.settingsPage.classList.remove("n1o2p");
   }
-  function xe(e, t) {
+  function Ee(e, t) {
     e.innerHTML = "";
-    C.forEach(function(i) {
-      var s = o("div");
-      s.className = "z9a0b";
-      s.title = Z(i.url);
-      var u = o("div");
-      u.className = "c1d2e";
-      if (i.img) {
-        var f = o("img");
-        f.src = i.img;
-        f.alt = Z(i.name);
-        u.appendChild(f);
+    y.forEach(function(r) {
+      var o = document.createElement("div");
+      o.className = "z9a0b";
+      o.title = q(r.url);
+      var l = document.createElement("div");
+      l.className = "c1d2e";
+      if (r.img) {
+        var u = document.createElement("img");
+        u.src = r.img;
+        u.alt = q(r.name);
+        l.appendChild(u);
       } else {
-        var g = o("i");
-        g.className = i.icon || "fa-solid fa-globe";
-        u.appendChild(g);
+        var m = document.createElement("i");
+        m.className = r.icon || "fa-solid fa-globe";
+        l.appendChild(m);
       }
-      var d = o("div");
+      var d = document.createElement("div");
       d.className = "f3g4h";
-      d.textContent = Z(i.name);
-      s.appendChild(u);
-      s.appendChild(d);
-      s.addEventListener("click", function() {
+      d.textContent = q(r.name);
+      o.appendChild(l);
+      o.appendChild(d);
+      o.addEventListener("click", function() {
         if (!t) return;
-        t.url = i.url;
-        t.title.textContent = i.name;
-        j(t);
-        H(i.url, t.id);
+        t.url = r.url;
+        t.title.textContent = r.name;
+        Z(t);
+        j(r.url, t.id);
       });
-      e.appendChild(s);
+      e.appendChild(o);
     });
-    var n = o("a");
+    var n = document.createElement("a");
     n.className = "discord-link";
     n.href = "#";
-    n.addEventListener("click", function(i) {
-      i.preventDefault();
-      var s = "https://discord.gg/33fPjXZPd";
+    n.addEventListener("click", function(r) {
+      r.preventDefault();
+      var o = "https://discord.gg/33fPjXZPd";
       if (!t) return;
-      t.url = s;
+      t.url = o;
       t.title.textContent = "discord";
-      j(t);
-      H(s, t.id);
+      Z(t);
+      j(o, t.id);
     });
-    var a = o("img");
-    a.src = E + "img/dc.svg";
+    var a = document.createElement("img");
+    a.src = P + "img/dc.svg";
     a.alt = "discord";
-    var r = o("span");
-    r.textContent = "join the discord";
+    var i = document.createElement("span");
+    i.textContent = "join the discord";
     n.appendChild(a);
-    n.appendChild(r);
+    n.appendChild(i);
     e.appendChild(n);
   }
-  function Fe(e) {
+  function $e(e) {
     var t = e.trim();
     if (!t) return null;
     if (/^https?:\/\//i.test(t)) return t;
     if (!/\s/.test(t) && (/^[a-z0-9-]+(\.[a-z0-9-]+)*\.[a-z]{2,}(:\d+)?([\/?#].*)?$/i.test(t) || /^\d{1,3}(\.\d{1,3}){3}(:\d+)?([\/?#].*)?$/.test(t) || /^localhost(:\d+)?([\/?#].*)?$/i.test(t))) return "https://" + t;
-    return q.replace("%s", encodeURIComponent(t));
+    return T.replace("%s", encodeURIComponent(t));
   }
-  function H(e, t) {
-    var n = v.get(t);
+  function j(e, t) {
+    var n = f.get(t);
     if (!n) return;
-    j(n);
+    Z(n);
     var a = async function() {
       try {
-        await Ue(n, e, R);
+        await Re(n, e, O);
         n.iframe.classList.add("n1o2p");
         if (!n.isA1) {
           n.url = e;
-          l.value = e;
-          te(e);
+          s.value = e;
+          ee(e);
           try {
             n.title.textContent = new URL(e).hostname;
-          } catch (r) {
+          } catch (i) {
             n.title.textContent = e;
           }
-          Ce(n, e);
+          ye(n, e);
         }
-      } catch (r) {
-        console.error(r);
+      } catch (i) {
+        console.error(i);
       }
     };
     a();
   }
-  function $(e) {
+  function U(e) {
     if (!e.settingsPage) {
-      e.settingsPage = o("div");
+      e.settingsPage = document.createElement("div");
       e.settingsPage.className = "i5j6k";
-      var t = o("div");
+      var t = document.createElement("div");
       t.className = "l7m8n";
-      var n = o("div");
+      var n = document.createElement("div");
       n.className = "o9p0q";
-      var a = o("button");
+      var a = document.createElement("button");
       a.className = "r1s2t";
       a.innerHTML = '<i class="fa-solid fa-arrow-left"></i>';
       a.onclick = function() {
         e.url = "";
         e.title.textContent = "n3w t3b";
-        ze(e);
-        U(e.id);
-        l.value = "";
+        Ue(e);
+        D(e.id);
+        s.value = "";
         document.getElementById("p5q6r").innerHTML = '<i class="fa-solid fa-globe"></i>';
-        W(e);
+        _(e);
       };
-      var r = o("div");
-      r.className = "u3v4w";
-      r.textContent = "s3ttin7gs";
+      var i = document.createElement("div");
+      i.className = "u3v4w";
+      i.textContent = "s3ttin7gs";
       n.appendChild(a);
-      n.appendChild(r);
-      var i = o("div");
-      i.className = "x5y6z";
-      var s = o("div");
-      s.className = "a7b8c";
-      s.textContent = "Network";
-      var u = o("div");
-      u.className = "d9e0f";
-      var f = o("div");
-      f.className = "g1h2i";
-      f.innerHTML = '<div class="j3k4l">w13p</div><div class="m5n6o">self explanitory</div>';
-      var g = o("input");
-      g.className = "p7q8r";
-      g.type = "text";
-      g.value = R;
-      g.placeholder = "wss://w13p.example.com/api/";
-      u.appendChild(f);
-      u.appendChild(g);
-      i.appendChild(s);
-      i.appendChild(u);
-      var d = o("div");
+      n.appendChild(i);
+      var r = document.createElement("div");
+      r.className = "x5y6z";
+      var o = document.createElement("div");
+      o.className = "a7b8c";
+      o.textContent = "Network";
+      var l = document.createElement("div");
+      l.className = "d9e0f";
+      var u = document.createElement("div");
+      u.className = "g1h2i";
+      u.innerHTML = '<div class="j3k4l">w13p</div><div class="m5n6o">self explanitory</div>';
+      var m = document.createElement("input");
+      m.className = "p7q8r";
+      m.type = "text";
+      m.value = O;
+      m.placeholder = "wss://w13p.example.com/api/";
+      l.appendChild(u);
+      l.appendChild(m);
+      r.appendChild(o);
+      r.appendChild(l);
+      var d = document.createElement("div");
       d.className = "x5y6z";
-      var p = o("div");
-      p.className = "a7b8c";
-      p.textContent = "Search";
-      var P = o("div");
-      P.className = "d9e0f";
-      var I = o("div");
-      I.className = "g1h2i";
-      I.innerHTML = '<div class="j3k4l">search engine</div><div class="m5n6o"></div>';
-      var S = o("select");
-      S.className = "s9t0u";
+      var v = document.createElement("div");
+      v.className = "a7b8c";
+      v.textContent = "Search";
+      var b = document.createElement("div");
+      b.className = "d9e0f";
+      var L = document.createElement("div");
+      L.className = "g1h2i";
+      L.innerHTML = '<div class="j3k4l">search engine</div><div class="m5n6o"></div>';
+      var N = document.createElement("select");
+      N.className = "s9t0u";
       var c = [{ v: "https://duckduckgo.com/search?q=%s", n: "DuckDuckGo" }, { v: "https://www.google.com/search?q=%s", n: "Google" }, { v: "https://www.bing.com/search?q=%s", n: "Bing" }, { v: "https://search.brave.com/search?q=%s", n: "Brave" }];
-      c.forEach(function(h) {
-        var L = o("option");
-        L.value = h.v;
-        L.textContent = h.n;
-        if (h.v === q) L.selected = true;
-        S.appendChild(L);
+      c.forEach(function(p) {
+        var k = document.createElement("option");
+        k.value = p.v;
+        k.textContent = p.n;
+        if (p.v === T) k.selected = true;
+        N.appendChild(k);
       });
-      P.appendChild(I);
-      P.appendChild(S);
-      d.appendChild(p);
-      d.appendChild(P);
-      var y = o("div");
-      y.className = "x5y6z";
-      var m = o("div");
-      m.className = "a7b8c f3g4h";
-      m.textContent = "afthmgbfa";
-      var x = o("div");
-      x.className = "d9e0f";
-      var A = o("div");
-      A.className = "g1h2i";
-      A.innerHTML = '<div class="j3k4l f3g4h">xhpuhx</div><div class="m5n6o"></div>';
-      var N = o("select");
-      N.className = "s9t0u f3g4h";
-      [{ v: "xgbeq", n: "xgbeq" }, { v: "juozifj", n: "juozifj" }].forEach(function(h) {
-        var L = o("option");
-        L.className = "f3g4h";
-        L.value = h.v;
-        L.textContent = h.n;
-        if (h.v === D) L.selected = true;
-        N.appendChild(L);
+      b.appendChild(L);
+      b.appendChild(N);
+      d.appendChild(v);
+      d.appendChild(b);
+      var w = document.createElement("div");
+      w.className = "x5y6z";
+      var g = document.createElement("div");
+      g.className = "a7b8c f3g4h";
+      g.textContent = "afthmgbfa";
+      var E = document.createElement("div");
+      E.className = "d9e0f";
+      var I = document.createElement("div");
+      I.className = "g1h2i";
+      I.innerHTML = '<div class="j3k4l f3g4h">xhpuhx</div><div class="m5n6o"></div>';
+      var A = document.createElement("select");
+      A.className = "s9t0u f3g4h";
+      [{ v: "xgbeq", n: "xgbeq" }, { v: "juozifj", n: "juozifj" }].forEach(function(p) {
+        var k = document.createElement("option");
+        k.className = "f3g4h";
+        k.value = p.v;
+        k.textContent = p.n;
+        if (p.v === R) k.selected = true;
+        A.appendChild(k);
       });
-      x.appendChild(A);
-      x.appendChild(N);
-      y.appendChild(m);
-      y.appendChild(x);
-      var b = o("div");
-      b.className = "x5y6z";
-      var ae = o("div");
-      ae.className = "a7b8c";
-      ae.textContent = "Actions";
-      var F = o("div");
-      F.className = "d9e0f";
-      var ie = o("div");
-      ie.className = "g1h2i";
-      ie.innerHTML = '<div class="j3k4l">Save settings</div><div class="m5n6o">apply + refresh stuff + save changes</div>';
-      var M = o("button");
-      M.className = "v1w2x";
-      M.textContent = "Save";
-      M.onclick = function() {
-        var h = g.value.trim();
-        if (h && h.startsWith("wss://")) {
-          R = h;
-          localStorage.setItem(le, h);
+      E.appendChild(I);
+      E.appendChild(A);
+      w.appendChild(g);
+      w.appendChild(E);
+      var adSec = document.createElement("div");
+      adSec.className = "x5y6z";
+      var adHdr = document.createElement("div");
+      adHdr.className = "a7b8c";
+      adHdr.textContent = "Ads";
+      var adBox = document.createElement("div");
+      adBox.className = "d9e0f";
+      var adLbl = document.createElement("div");
+      adLbl.className = "g1h2i";
+      adLbl.innerHTML = '<div class="j3k4l">show ads</div><div class="m5n6o">off by default</div>';
+      var adSel = document.createElement("select");
+      adSel.className = "s9t0u";
+      [{ v: "off", n: "Off" }, { v: "on", n: "On" }].forEach(function(p) {
+        var k = document.createElement("option");
+        k.value = p.v;
+        k.textContent = p.n;
+        if ((p.v === "on") === (localStorage.getItem("ads") === "true")) k.selected = true;
+        adSel.appendChild(k);
+      });
+      adBox.appendChild(adLbl);
+      adBox.appendChild(adSel);
+      adSec.appendChild(adHdr);
+      adSec.appendChild(adBox);
+      var C = document.createElement("div");
+      C.className = "x5y6z";
+      var ne = document.createElement("div");
+      ne.className = "a7b8c";
+      ne.textContent = "Actions";
+      var z = document.createElement("div");
+      z.className = "d9e0f";
+      var ae = document.createElement("div");
+      ae.className = "g1h2i";
+      ae.innerHTML = '<div class="j3k4l">Save settings</div><div class="m5n6o">apply + refresh stuff + save changes</div>';
+      var H = document.createElement("button");
+      H.className = "v1w2x";
+      H.textContent = "Save";
+      H.onclick = function() {
+        var p = m.value.trim();
+        if (p && p.startsWith("wss://")) {
+          O = p;
+          localStorage.setItem(se, p);
         }
-        q = S.value;
-        localStorage.setItem(ue, q);
-        D = N.value;
-        localStorage.setItem(fe, D);
-        M.textContent = "Saved";
+        T = N.value;
+        localStorage.setItem(le, T);
+        R = A.value;
+        localStorage.setItem(ue, R);
+        var adsOn = adSel.value === "on";
+        var wasAdsOn = localStorage.getItem("ads") === "true";
+        localStorage.setItem("ads", adsOn ? "true" : "false");
+        if (adsOn !== wasAdsOn) {
+          location.reload();
+          return;
+        }
+        H.textContent = "Saved";
         setTimeout(function() {
-          M.textContent = "Save";
+          H.textContent = "Save";
         }, 1200);
       };
-      F.appendChild(ie);
-      F.appendChild(M);
-      b.appendChild(ae);
-      b.appendChild(F);
+      z.appendChild(ae);
+      z.appendChild(H);
+      C.appendChild(ne);
+      C.appendChild(z);
       t.appendChild(n);
-      t.appendChild(i);
+      t.appendChild(r);
       t.appendChild(d);
-      t.appendChild(y);
-      t.appendChild(b);
+      t.appendChild(w);
+      t.appendChild(adSec);
+      t.appendChild(C);
       e.settingsPage.appendChild(t);
-      X.appendChild(e.settingsPage);
+      V.appendChild(e.settingsPage);
     }
-    v.forEach(function(h) {
-      h.iframe.classList.remove("n1o2p");
-      if (h.newZklPage) h.newZklPage.style.display = "none";
-      if (h.settingsPage) h.settingsPage.classList.remove("n1o2p");
+    f.forEach(function(p) {
+      p.iframe.classList.remove("n1o2p");
+      if (p.newZklPage) p.newZklPage.style.display = "none";
+      if (p.settingsPage) p.settingsPage.classList.remove("n1o2p");
     });
     e.settingsPage.classList.add("n1o2p");
     e.iframe.classList.remove("n1o2p");
     if (e.newZklPage) e.newZklPage.style.display = "none";
-    l.value = T;
-    e.url = T;
+    s.value = S;
+    e.url = S;
     e.title.textContent = "s3ttin7gs";
     document.getElementById("p5q6r").innerHTML = '<i class="fa-solid fa-gear"></i>';
-    k = e.id;
-    W(e);
+    x = e.id;
+    _(e);
   }
-  var z = ["https://zk.mydns.se", "https://itcode.vip", "https://spych.org", "https://elkamisd.online", "https://itcode.fyi", "https://zakaon.top"];
+  var $ = ["https://zk.mydns.se", "https://itcode.vip", "https://spych.org", "https://elkamisd.online", "https://itcode.fyi", "https://zakaon.top"];
   (function() {
     var e = "http://www.w3.org/1999/xhtml";
     var t = function(c) {
@@ -918,137 +947,137 @@
     (document.head || document.documentElement).appendChild(n);
     var a = document.getElementById("f4g5h");
     if (!a) return;
-    var r = [], i = -1, s = "", u = 0, f = null, g = 0;
+    var i = [], r = -1, o = "", l = 0, u = null, m = 0;
     function d() {
       a.style.display = "none";
       a.textContent = "";
-      r = [];
-      i = -1;
-      if (f) {
-        f.abort();
-        f = null;
+      i = [];
+      r = -1;
+      if (u) {
+        u.abort();
+        u = null;
       }
     }
-    function p(c) {
-      r.forEach(function(y, m) {
-        y.classList.toggle("z2a3b", m === c);
+    function v(c) {
+      i.forEach(function(w, g) {
+        w.classList.toggle("z2a3b", g === c);
       });
-      i = c;
-      l.value = c < 0 ? s : r[c].textContent;
+      r = c;
+      s.value = c < 0 ? o : i[c].textContent;
     }
-    function P(c) {
-      l.value = c;
+    function b(c) {
+      s.value = c;
       d();
-      l.dispatchEvent(new KeyboardEvent("keydown", { key: "Enter", bubbles: true }));
+      s.dispatchEvent(new KeyboardEvent("keydown", { key: "Enter", bubbles: true }));
     }
-    function I(c) {
+    function L(c) {
       a.textContent = "";
-      r = [];
-      i = -1;
-      c.slice(0, 8).forEach(function(y) {
-        var m = t("div");
-        m.className = "r6s7t";
-        var x = t("i");
-        x.className = "fa-solid fa-magnifying-glass";
-        var A = t("span");
-        A.textContent = y;
-        m.appendChild(x);
-        m.appendChild(A);
-        m.addEventListener("mousedown", function(N) {
-          N.preventDefault();
-          P(y);
+      i = [];
+      r = -1;
+      c.slice(0, 8).forEach(function(w) {
+        var g = t("div");
+        g.className = "r6s7t";
+        var E = t("i");
+        E.className = "fa-solid fa-magnifying-glass";
+        var I = t("span");
+        I.textContent = w;
+        g.appendChild(E);
+        g.appendChild(I);
+        g.addEventListener("mousedown", function(A) {
+          A.preventDefault();
+          b(w);
         });
-        a.appendChild(m);
-        r.push(m);
+        a.appendChild(g);
+        i.push(g);
       });
-      a.style.display = r.length ? "block" : "none";
+      a.style.display = i.length ? "block" : "none";
     }
-    function S(c, y) {
-      var m = z.slice(g).concat(z.slice(0, g)), x = 0;
-      function A() {
-        if (x >= m.length) return Promise.resolve(null);
-        var N = m[x++];
-        return fetch(String(N).replace(/\/+$/, "") + "/s/" + encodeURIComponent(c), { signal: y, credentials: "omit" }).then(function(b) {
-          if (!b.ok) throw new Error("HTTP " + b.status);
-          return b.json();
-        }).then(function(b) {
-          g = Math.max(0, z.indexOf(N));
-          return b;
-        }).catch(function(b) {
-          if (y.aborted) throw b;
-          return A();
+    function N(c, w) {
+      var g = $.slice(m).concat($.slice(0, m)), E = 0;
+      function I() {
+        if (E >= g.length) return Promise.resolve(null);
+        var A = g[E++];
+        return fetch(String(A).replace(/\/+$/, "") + "/s/" + encodeURIComponent(c), { signal: w, credentials: "omit" }).then(function(C) {
+          if (!C.ok) throw new Error("HTTP " + C.status);
+          return C.json();
+        }).then(function(C) {
+          m = Math.max(0, $.indexOf(A));
+          return C;
+        }).catch(function(C) {
+          if (w.aborted) throw C;
+          return I();
         });
       }
-      return A();
+      return I();
     }
-    l.addEventListener("input", function() {
-      s = l.value;
-      clearTimeout(u);
-      var c = s.trim();
+    s.addEventListener("input", function() {
+      o = s.value;
+      clearTimeout(l);
+      var c = o.trim();
       if (!c || /^education:\/\//i.test(c)) {
         d();
         return;
       }
-      u = setTimeout(function() {
-        if (f) f.abort();
-        var y = f = new AbortController();
-        S(c, y.signal).then(function(m) {
-          if (y !== f || l.value !== s || document.activeElement !== l) return;
-          I(Array.isArray(m) && Array.isArray(m[1]) ? m[1].filter(function(x) {
-            return typeof x === "string";
+      l = setTimeout(function() {
+        if (u) u.abort();
+        var w = u = new AbortController();
+        N(c, w.signal).then(function(g) {
+          if (w !== u || s.value !== o || document.activeElement !== s) return;
+          L(Array.isArray(g) && Array.isArray(g[1]) ? g[1].filter(function(E) {
+            return typeof E === "string";
           }) : []);
         }).catch(function() {
         });
       }, 130);
     });
-    l.addEventListener("keydown", function(c) {
+    s.addEventListener("keydown", function(c) {
       if (c.key === "Enter") {
-        clearTimeout(u);
+        clearTimeout(l);
         d();
         return;
       }
-      if (!r.length) return;
+      if (!i.length) return;
       if (c.key === "ArrowDown") {
         c.preventDefault();
-        p(i + 1 >= r.length ? -1 : i + 1);
+        v(r + 1 >= i.length ? -1 : r + 1);
       } else if (c.key === "ArrowUp") {
         c.preventDefault();
-        p(i - 1 < -1 ? r.length - 1 : i - 1);
+        v(r - 1 < -1 ? i.length - 1 : r - 1);
       } else if (c.key === "Escape") {
-        p(-1);
+        v(-1);
         d();
       }
     });
-    l.addEventListener("blur", function() {
+    s.addEventListener("blur", function() {
       setTimeout(d, 120);
     });
   })();
-  l.addEventListener("keydown", function(e) {
+  s.addEventListener("keydown", function(e) {
     if (e.key === "Enter") {
       e.preventDefault();
-      var t = l.value.trim();
-      var n = v.get(k);
+      var t = s.value.trim();
+      var n = f.get(x);
       if (!t || !n) return;
-      je();
-      if (t === T || t === G || t === Q || t === Y || t.startsWith("education://")) {
-        n.url = T;
+      qe();
+      if (t === S || t === G || t === X || t === Q || t.startsWith("education://")) {
+        n.url = S;
         n.title.textContent = "s3ttin7gs";
-        $(n);
+        U(n);
         return;
       }
-      var a = Fe(t);
+      var a = $e(t);
       if (!a) return;
       n.url = a;
       n.title.textContent = a.replace(/^https?:\/\//, "").split("/")[0] || t;
-      j(n);
-      H(a, k);
+      Z(n);
+      j(a, x);
     }
   });
-  ve.onclick = function() {
+  fe.onclick = function() {
     B();
   };
-  Be.onclick = function() {
-    var e = v.get(k);
+  Ae.onclick = function() {
+    var e = f.get(x);
     if (e && e.frame && e.frame.go) {
       try {
         e.iframe.contentWindow.history.back();
@@ -1056,8 +1085,8 @@
       }
     }
   };
-  Se.onclick = function() {
-    var e = v.get(k);
+  Be.onclick = function() {
+    var e = f.get(x);
     if (e && e.frame && e.frame.go) {
       try {
         e.iframe.contentWindow.history.forward();
@@ -1065,62 +1094,62 @@
       }
     }
   };
-  Te.onclick = function() {
-    var e = v.get(k);
-    if (e && e.url) H(e.url, k);
+  Ne.onclick = function() {
+    var e = f.get(x);
+    if (e && e.url) j(e.url, x);
   };
-  ge.onclick = function() {
-    var e = ge.querySelector("i");
+  me.onclick = function() {
+    var e = me.querySelector("i");
     e.classList.toggle("fa-regular");
     e.classList.toggle("fa-solid");
   };
-  qe.onclick = function() {
-    var e = v.get(k);
+  Se.onclick = function() {
+    var e = f.get(x);
     if (e) {
-      e.url = T;
+      e.url = S;
       e.title.textContent = "s3ttin7gs";
-      $(e);
+      U(e);
     }
   };
   document.getElementById("sidebar-game").onclick = function() {
     var e = B();
-    var t = v.get(e);
+    var t = f.get(e);
     if (t) {
-      t.iframe.src = (J || location.origin) + "/g.html";
-      t.url = me;
+      t.iframe.src = (F || location.origin) + "/g.html";
+      t.url = ge;
       t.title.textContent = "g@mez";
-      l.value = me;
+      s.value = ge;
       document.getElementById("p5q6r").innerHTML = '<i class="fa-solid fa-lock"></i>';
-      j(t);
+      Z(t);
       t.iframe.classList.add("n1o2p");
-      W(t);
+      _(t);
     }
   };
   document.getElementById("sidebar-chat").onclick = function() {
     var e = B();
-    var t = v.get(e);
+    var t = f.get(e);
     if (t) {
-      t.iframe.src = (J || location.origin) + "/chat.html";
-      t.url = he;
+      t.iframe.src = (F || location.origin) + "/chat.html";
+      t.url = pe;
       t.title.textContent = "ch@t";
-      l.value = he;
+      s.value = pe;
       document.getElementById("p5q6r").innerHTML = '<i class="fa-solid fa-lock"></i>';
-      j(t);
+      Z(t);
       t.iframe.classList.add("n1o2p");
-      W(t);
+      _(t);
     }
   };
   document.getElementById("sidebar-a1").onclick = function() {
     var e = B();
-    var t = v.get(e);
+    var t = f.get(e);
     if (t) {
       t.isA1 = true;
-      H(Ze, e);
-      t.url = ee;
+      j(Te, e);
+      t.url = Y;
       t.title.textContent = "A1";
-      l.value = ee;
+      s.value = Y;
       document.getElementById("p5q6r").innerHTML = '<i class="fa-solid fa-lock"></i>';
-      W(t);
+      _(t);
     }
   };
   document.getElementById("sidebar-roblox").onclick = function() {
@@ -1131,42 +1160,42 @@
     var n;
     try {
       n = localStorage.getItem("use_id");
-    } catch (s) {
+    } catch (o) {
     }
     if (!n || !/^[A-Za-z0-9_-]{16,64}$/.test(n)) {
       var a = crypto.getRandomValues(new Uint8Array(16));
-      n = Array.prototype.map.call(a, function(s) {
-        return ("0" + s.toString(16)).slice(-2);
+      n = Array.prototype.map.call(a, function(o) {
+        return ("0" + o.toString(16)).slice(-2);
       }).join("");
       try {
         localStorage.setItem("use_id", n);
-      } catch (s) {
+      } catch (o) {
       }
     }
-    var r = 1e3;
-    function i() {
-      var s = new WebSocket(re.replace(/^http/, "ws").replace(/\/$/, "") + "/use/?id=" + n);
-      s.onmessage = function(u) {
+    var i = 1e3;
+    function r() {
+      var o = new WebSocket(re.replace(/^http/, "ws").replace(/\/$/, "") + "/use/?id=" + n);
+      o.onmessage = function(l) {
         try {
-          t.textContent = JSON.parse(u.data).online;
+          t.textContent = JSON.parse(l.data).online;
           e.classList.add("on");
-          r = 1e3;
-        } catch (f) {
+          i = 1e3;
+        } catch (u) {
         }
       };
-      s.onclose = function() {
+      o.onclose = function() {
         e.classList.remove("on");
-        setTimeout(i, r);
-        r = Math.min(r * 2, 3e4);
+        setTimeout(r, i);
+        i = Math.min(i * 2, 3e4);
       };
     }
-    V.then(i);
+    K.then(r);
   })();
   B();
 })();
-
 //]]></script>
 </body>
 </html>
+
   </foreignObject>
 </svg>
