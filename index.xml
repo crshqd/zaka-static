@@ -90,7 +90,11 @@
 <script src="js/zaka-newwin.055848f6.js"></script>
 <script src=".assets/index-k9v3f1.js"></script>
 
-<script>//<![CDATA[(function() {
+<script>//<![CDATA[
+(function(){try{if(document.contentType&&/xml/i.test(document.contentType)&&!/xhtml/i.test(document.contentType)){var o=document.createElement.bind(document);document.createElement=function(t){try{return document.createElementNS("http://www.w3.org/1999/xhtml",t)}catch(e){return o(t)}};}}catch(e){}})();
+//]]></script>
+<script>//<![CDATA[
+(function() {
   "use strict";
   var P = new URL("./", location.href).pathname;
   var re = "", F = "", ie = "", oe = "";
