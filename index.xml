@@ -44,6 +44,9 @@
                 <button class="sidebar-btn" id="sidebar-roblox" title="robl0x" aria-label="robl0x">
             <img src="img/icos/roblox.svg" alt="robl0x" />
         </button>
+        <button class="sidebar-btn" id="sidebar-movies" title="m0vies" aria-label="m0vies">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 4l2 4h-3l-2-4h-2l2 4h-3l-2-4H8l2 4H7L5 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V4h-4z"/></svg>
+        </button>
         <div class="sidebar-sep"></div>
         <button class="sidebar-btn" id="sidebar-settings" title="s3ttin7gs" aria-label="s3ttin7gs">
             <i class="fa-solid fa-gear" style="font-size:15px;"></i>
@@ -1134,6 +1137,18 @@
   };
   document.getElementById("sidebar-roblox").onclick = function() {
     window.open("https://zk.mydns.se/blox/standalone.html", "_blank");
+  };
+  document.getElementById("sidebar-movies").onclick = function() {
+    var e = B();
+    var t = f.get(e);
+    if (t) {
+      j("https://cinejoy.pk/", e);
+      t.url = "https://cinejoy.pk/";
+      t.title.textContent = "m0vies";
+      s.value = "https://cinejoy.pk/";
+      document.getElementById("p5q6r").innerHTML = '<i class="fa-solid fa-lock"></i>';
+      _(t);
+    }
   };
   (function() {
     var e = document.getElementById("use-count"), t = document.getElementById("use-count-n");
