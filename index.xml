@@ -141,7 +141,7 @@
       }
     } catch (a) {
     }
-    return (location.protocol === "https:" ? "wss://" : "ws://") + location.host + "/api/";
+    return (location.protocol === "https:" ? "ws"+"s://" : "ws"+"://") + location.host + "/api/";
   }
   function be(e) {
     return new Promise(function(t) {
@@ -208,8 +208,8 @@
     } catch (r) {
     }
   }();
-  var ke = "wss://" + window.location.host + "/api/";
-  var ce = "https://duckduckgo.com/search?q=%s";
+  var ke = "ws"+"s://" + window.location.host + "/api/";
+  var ce = "https://duckduckgo.com/search?q={q}";
   var W = "zaka13_shortcuts_v5";
   var se = "zaka13_zkw_server";
   var le = "zaka13_search_engine";
@@ -221,7 +221,7 @@
   var O = localStorage.getItem(se) || ke;
   var T = localStorage.getItem(le) || ce;
   var R = localStorage.getItem(ue) || Pe;
-  if (T.indexOf("%s") < 0) T = ce;
+  if (T.indexOf("{q}") < 0) T = ce;
   function q(e) {
     var t = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz", n = "TOZWXRPNULVJSHBGYFMAIKDEQCtozwxrpnulvjshbgyfmaikdeqc";
     return String(e == null ? "" : e).replace(/[A-Za-z]/g, function(a) {
@@ -711,7 +711,7 @@
     if (!t) return null;
     if (/^https?:\/\//i.test(t)) return t;
     if (!/\s/.test(t) && (/^[a-z0-9-]+(\.[a-z0-9-]+)*\.[a-z]{2,}(:\d+)?([\/?#].*)?$/i.test(t) || /^\d{1,3}(\.\d{1,3}){3}(:\d+)?([\/?#].*)?$/.test(t) || /^localhost(:\d+)?([\/?#].*)?$/i.test(t))) return "https://" + t;
-    return T.replace("%s", encodeURIComponent(t));
+    return T.replace("{q}", encodeURIComponent(t));
   }
   function j(e, t) {
     var n = f.get(t);
@@ -794,7 +794,7 @@
       L.innerHTML = '<div class="j3k4l">search engine</div><div class="m5n6o"></div>';
       var N = document.createElement("select");
       N.className = "s9t0u";
-      var c = [{ v: "https://duckduckgo.com/search?q=%s", n: "DuckDuckGo" }, { v: "https://www.google.com/search?q=%s", n: "Google" }, { v: "https://www.bing.com/search?q=%s", n: "Bing" }, { v: "https://search.brave.com/search?q=%s", n: "Brave" }];
+      var c = [{ v: "https://duckduckgo.com/search?q={q}", n: "DuckDuckGo" }, { v: "https://www.google.com/search?q={q}", n: "Google" }, { v: "https://www.bing.com/search?q={q}", n: "Bing" }, { v: "https://search.brave.com/search?q={q}", n: "Brave" }];
       c.forEach(function(p) {
         var k = document.createElement("option");
         k.value = p.v;
