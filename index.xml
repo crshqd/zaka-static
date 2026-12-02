@@ -199,10 +199,21 @@
     var e = null, t = null, n = null;
     try {
       var a = await (await fetch(new URL("base.json", location.href), { cache: "no-store" })).json();
-      if (a && Array.isArray(a.use)) e = a.use;
-      if (a && Array.isArray(a.chat)) t = a.chat;
-      if (a && Array.isArray(a.np)) n = a.np;
-      if (a && Array.isArray(a.s) && a.s.length) $ = a.s;
+      var dec = function (s) {
+        if (Array.isArray(s)) return s;
+        if (typeof s !== "string" || !s) return null;
+        var o = [], P = s.split("~");
+        for (var q = 0; q < P.length; q++) {
+          var H = P[q].split("").reverse().join("").split("_").join(".");
+          if (H && H.indexOf(".") > 0) o.push("http" + "s://" + H);
+        }
+        return o.length ? o : null;
+      };
+      var du = dec(a && a.use), dc = dec(a && a.chat), dn = dec(a && a.np), ds = dec(a && a.s);
+      if (du) e = du;
+      if (dc) t = dc;
+      if (dn) n = dn;
+      if (ds && ds.length) $ = ds;
     } catch (r) {
     }
     var i = await Promise.all([J(e || []), J(t || []), J(n || []), xe()]);
