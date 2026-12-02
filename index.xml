@@ -135,10 +135,18 @@
     try {
       var e = await fetch(new URL("w.json", location.href), { cache: "no-store" });
       var t = await e.json();
-      if (Array.isArray(t)) {
-        for (var n = 0; n < t.length; n++) {
-          if (await Ce(t[n])) return t[n];
+      var L = [];
+      if (t && typeof t.d === "string") {
+        var P = t.d.split("~");
+        for (var m = 0; m < P.length; m++) {
+          var H = P[m].split("").reverse().join("").split("_").join(".");
+          if (H && H.indexOf(".") > 0) L.push("ws" + "s://" + H + "/api/");
         }
+      } else if (Array.isArray(t)) {
+        L = t;
+      }
+      for (var n = 0; n < L.length; n++) {
+        if (await Ce(L[n])) return L[n];
       }
     } catch (a) {
     }
