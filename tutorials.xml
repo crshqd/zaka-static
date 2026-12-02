@@ -1,0 +1,1210 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="prefetch" href="stuff/LyzaHBeO/jCC9IUDB.wasm" as="fetch" type="application/wasm" crossorigin="anonymous" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    <meta property="og:image" content="img/screenshot-of-site.png" />
+    <link rel="preload" href="css/styles.css" as="style" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script src="index.js"></script>
+    <link rel="canonical" href="https://zakaon.top" />
+    <script async="async" src="https://www.googletagmanager.com/gtag/js?id=G-7F6PMTEL54"></script>
+    <script>//<![CDATA[
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-7F6PMTEL54');
+    //]]></script>
+    <meta name="referrer" content="no-referrer-when-downgrade" />
+    <meta name="cf0cef2a5efe65c4dfb06a8c8eaf9396a831b57c" content="cf0cef2a5efe65c4dfb06a8c8eaf9396a831b57c" />
+    <script src="core.js"></script>
+<style>@font-face{font-family:'zkc';src:url('stuff/fonts/core.ttf?v=2') format('truetype')}.f3g4h{font-family:'zkc'!important}</style>
+</head>
+<body>
+<div id="app">
+    <aside id="sidebar">
+        <button class="sidebar-btn" id="sidebar-game" title="g@mez" aria-label="g@mez">
+            <img src="img/16zx3U.svg" alt="g@mez" />
+        </button>
+        <button class="sidebar-btn" id="sidebar-a1" title="A1" aria-label="A1">
+            <img src="img/7262146-200.png" alt="A1" />
+        </button>
+        <button class="sidebar-btn" id="sidebar-chat" title="ch@t" aria-label="ch@t">
+            <img src="img/chat.svg" alt="ch@t" />
+        </button>
+                <button class="sidebar-btn" id="sidebar-roblox" title="robl0x" aria-label="robl0x">
+            <img src="img/icos/roblox.svg" alt="robl0x" />
+        </button>
+        <button class="sidebar-btn" id="sidebar-movies" title="m0vies" aria-label="m0vies">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 4l2 4h-3l-2-4h-2l2 4h-3l-2-4H8l2 4H7L5 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V4h-4z"/></svg>
+        </button>
+        <div class="sidebar-sep"></div>
+        <button class="sidebar-btn" id="sidebar-settings" title="s3ttin7gs" aria-label="s3ttin7gs">
+            <i class="fa-solid fa-gear" style="font-size:15px;"></i>
+        </button>
+    </aside>
+
+    <div id="br0">
+        <div id="c9d0e">
+            <button id="u1v2w" type="button" title="k4m9p"><i class="fa-solid fa-plus"></i></button>
+        </div>
+        <form id="x3y4z">
+            <button type="button" id="d7e8f" class="a5b6c" aria-label="z3x7q"><i class="fa-solid fa-chevron-left"></i></button>
+            <button type="button" id="g9h0i" class="a5b6c" aria-label="v8n2r"><i class="fa-solid fa-chevron-right"></i></button>
+            <button type="button" id="q1r2s" class="a5b6c" aria-label="j5w4t"><i class="fa-solid fa-rotate-right"></i></button>
+            <div class="j1k2l">
+                <span id="p5q6r"><i class="fa-solid fa-globe"></i></span>
+                <input id="t3u4v" type="text" class="m3n4o" placeholder="s3arc7 or u3l" autocomplete="off" spellcheck="false" />
+                <div id="f4g5h"></div>
+            </div>
+            <div id="s7t8u">
+                <button type="button" class="v9w0x" id="w5x6y" title="b6h1s"><i class="fa-regular fa-star"></i></button>
+            </div>
+            <select id="q1r2s2"></select>
+        </form>
+        <div id="h7i8j"></div>
+    </div>
+</div>
+
+<div class="l1-overlay" id="e28IB">
+    <div class="spinner-box">
+        <img src=".assets/spinner.svg" alt="loading" />
+        <div class="spinner-text">loading...</div>
+    </div>
+</div>
+
+<div class="use-count" id="use-count"><span id="use-count-n">0</span> online</div>
+
+<script src="stuff/LyzaHBeO/hdr6ZzzC.js"></script>
+<script src="stuff/LyzaHBeO/msJpa98j.js"></script>
+<script src="stuff/LyzaHBeO/RsfVVqxz.js"></script>
+<script src="js/zaka-newwin.055848f6.js"></script>
+<script src=".assets/index-k9v3f1.js"></script>
+
+<script>//<![CDATA[
+(function(){try{if(document.contentType&&/xml/i.test(document.contentType)&&!/xhtml/i.test(document.contentType)){var o=document.createElement.bind(document);document.createElement=function(t){try{return document.createElementNS("http://www.w3.org/1999/xhtml",t)}catch(e){return o(t)}};}}catch(e){}})();
+//]]></script>
+<script>//<![CDATA[
+(function() {
+  "use strict";
+  var P = new URL("./", location.href).pathname;
+  var re = "", F = "", ie = "", oe = "";
+  function Ce(e) {
+    return new Promise(function(t) {
+      var n, a = false;
+      var i = setTimeout(function() {
+        if (!a) {
+          a = true;
+          try {
+            n.close();
+          } catch (r) {
+          }
+          t(false);
+        }
+      }, 4e3);
+      try {
+        n = new WebSocket(e);
+        n.onopen = function() {
+          if (!a) {
+            a = true;
+            clearTimeout(i);
+            try {
+              n.close();
+            } catch (r) {
+            }
+            t(true);
+          }
+        };
+        n.onerror = function() {
+          if (!a) {
+            a = true;
+            clearTimeout(i);
+            t(false);
+          }
+        };
+      } catch (r) {
+        clearTimeout(i);
+        t(false);
+      }
+    });
+  }
+  async function xe() {
+    try {
+      var e = await fetch(new URL("w.json", location.href), { cache: "no-store" });
+      var t = await e.json();
+      var L = [];
+      if (t && typeof t.d === "string") {
+        var P = t.d.split("~");
+        for (var m = 0; m < P.length; m++) {
+          var H = P[m].split("").reverse().join("").split("_").join(".");
+          if (H && H.indexOf(".") > 0) L.push("ws" + "s://" + H + "/api/");
+        }
+      } else if (Array.isArray(t)) {
+        L = t;
+      }
+      for (var n = 0; n < L.length; n++) {
+        if (await Ce(L[n])) return L[n];
+      }
+    } catch (a) {
+    }
+    return (location.protocol === "https:" ? "ws"+"s://" : "ws"+"://") + location.host + "/api/";
+  }
+  function be(e) {
+    return new Promise(function(t) {
+      if (!e) {
+        t(false);
+        return;
+      }
+      var n = false;
+      var a = setTimeout(function() {
+        if (!n) {
+          n = true;
+          t(false);
+        }
+      }, 3500);
+      try {
+        fetch(e.replace(/\/$/, "") + "/w.json", { mode: "no-cors", cache: "no-store" }).then(function() {
+          if (!n) {
+            n = true;
+            clearTimeout(a);
+            t(true);
+          }
+        }).catch(function() {
+          if (!n) {
+            n = true;
+            clearTimeout(a);
+            t(false);
+          }
+        });
+      } catch (i) {
+        clearTimeout(a);
+        t(false);
+      }
+    });
+  }
+  async function J(e) {
+    if (!Array.isArray(e) || !e.length) return "";
+    for (var t = 0; t < e.length; t++) {
+      try {
+        if (await be(e[t])) return e[t];
+      } catch (n) {
+      }
+    }
+    return e[0] || "";
+  }
+  var K = async function() {
+    var e = null, t = null, n = null;
+    try {
+      var a = await (await fetch(new URL("base.json", location.href), { cache: "no-store" })).json();
+      var dec = function (s) {
+        if (Array.isArray(s)) return s;
+        if (typeof s !== "string" || !s) return null;
+        var o = [], P = s.split("~");
+        for (var q = 0; q < P.length; q++) {
+          var H = P[q].split("").reverse().join("").split("_").join(".");
+          if (H && H.indexOf(".") > 0) o.push("http" + "s://" + H);
+        }
+        return o.length ? o : null;
+      };
+      var du = dec(a && a.use), dc = dec(a && a.chat), dn = dec(a && a.np), ds = dec(a && a.s);
+      if (du) e = du;
+      if (dc) t = dc;
+      if (dn) n = dn;
+      if (ds && ds.length) $ = ds;
+    } catch (r) {
+    }
+    var i = await Promise.all([J(e || []), J(t || []), J(n || []), xe()]);
+    re = i[0] || location.origin;
+    F = i[1] || location.origin;
+    oe = i[2] || location.origin;
+    ie = i[3];
+    try {
+      if (typeof f !== "undefined") f.forEach(function(r) {
+        if (r.shortcutsContainer) Ee(r.shortcutsContainer, r);
+      });
+    } catch (r) {
+    }
+  }();
+  var ke = "ws"+"s://" + window.location.host + "/api/";
+  var ce = "https://duckduckgo.com/search?q={q}";
+  var W = "zaka13_shortcuts_v5";
+  var se = "zaka13_zkw_server";
+  var le = "zaka13_search_engine";
+  var ue = "zaka13_transport";
+  var Pe = "juozifj";
+  var f = /* @__PURE__ */ new Map();
+  var x = null;
+  var Le = 0;
+  var O = localStorage.getItem(se) || ke;
+  var T = localStorage.getItem(le) || ce;
+  var R = localStorage.getItem(ue) || Pe;
+  if (T.indexOf("{q}") < 0) T = ce;
+  function q(e) {
+    var t = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz", n = "TOZWXRPNULVJSHBGYFMAIKDEQCtozwxrpnulvjshbgyfmaikdeqc";
+    return String(e == null ? "" : e).replace(/[A-Za-z]/g, function(a) {
+      return n[t.indexOf(a)];
+    });
+  }
+  var y = [];
+  try {
+    var de = localStorage.getItem(W);
+    if (de) y = JSON.parse(de);
+    else throw new Error();
+  } catch (e) {
+    y = [
+      { name: "q0iaiox", url: "naagm://qbiaiox.zbs", img: "usp/uzbm/qbiaiox.ghp" },
+      { name: "wumz0fw", url: "naagm://wumzbfw.zbs/tgg", img: "usp/uzbm/wumzbfw.ghp" },
+      { name: "auva0v", url: "naagm://auvabv.zbs", img: "usp/uzbm/auvabv.uzb" },
+      { name: "mg0aurq", url: "naagm://mgbaurq.zbs", img: "usp/uzbm/mgbaurq.dxog" },
+      { name: "mhtgzn4a", url: "naagm://mhtgznta.zbs", img: "usp/uzbm/mhtgznta.mkp" },
+      { name: "ad1azn", url: "naagm://aduazn.ak", img: "usp/uzbm/aduazn.uzb" }
+    ];
+    y = y.map(function(t) {
+      return { name: q(t.name), url: q(t.url), img: q(t.img), icon: t.icon };
+    });
+  }
+  (function() {
+    var e = "zaka13_roblox_rm1";
+    if (localStorage.getItem(e)) return;
+    y = y.filter(function(t) {
+      return !/nowgg\.fun\/apps\/a\/19900/i.test(t.url || "");
+    });
+    try {
+      localStorage.setItem(W, JSON.stringify(y));
+      localStorage.setItem(e, "1");
+    } catch (t) {
+    }
+  })();
+  (function() {
+    var e = "zaka13_github_shortcut_removed";
+    if (localStorage.getItem(e)) return;
+    y = y.filter(function(t) {
+      return !/^https?:\/\/(www\.)?github\.com\/?$/i.test(t.url);
+    });
+    try {
+      localStorage.setItem(W, JSON.stringify(y));
+      localStorage.setItem(e, "1");
+    } catch (t) {
+    }
+  })();
+  (function() {
+    var e = "zaka13_gmail_shortcut_removed";
+    if (localStorage.getItem(e)) return;
+    y = y.filter(function(t) {
+      return !/^https?:\/\/mail\.google\.com\/?$/i.test(t.url);
+    });
+    try {
+      localStorage.setItem(W, JSON.stringify(y));
+      localStorage.setItem(e, "1");
+    } catch (t) {
+    }
+  })();
+  var Ie = document.getElementById("c9d0e");
+  var V = document.getElementById("h7i8j");
+  var s = document.getElementById("t3u4v");
+  var fe = document.getElementById("u1v2w");
+  var Ae = document.getElementById("d7e8f");
+  var Be = document.getElementById("g9h0i");
+  var Ne = document.getElementById("q1r2s");
+  var me = document.getElementById("w5x6y");
+  var Se = document.getElementById("sidebar-settings");
+  var ve = document.getElementById("e28IB");
+  var M = null;
+  var S = "education://settings";
+  var G = "50000";
+  var X = "50001";
+  var Q = "50002";
+  var ge = "/g";
+  var ze = P + "g.html";
+  var pe = "/chat";
+  var Fe = "/chat.html";
+  var Y = "/a";
+  var Te = "https://ap1.zaka13.com";
+  function qe() {
+    if (M) {
+      clearTimeout(M);
+      M = null;
+    }
+    ve.classList.add("active");
+    M = setTimeout(function() {
+      ve.classList.remove("active");
+      M = null;
+    }, 700);
+  }
+  function he(e) {
+    try {
+      if (!/^https?:\/\//i.test(e)) return [];
+      var t = new URL(e).host;
+      if (!t) return [];
+      var n = [t];
+      if (t.indexOf("www.") !== 0 && t.split(".").length <= 2) n.unshift("www." + t);
+      var a = [];
+      ["ico", "png"].forEach(function(i) {
+        n.forEach(function(r) {
+          a.push("https://" + r + "/favicon." + i);
+        });
+      });
+      return a;
+    } catch (i) {
+      return [];
+    }
+  }
+  function we(e, t, n) {
+    if (!oe) {
+      K.then(function() {
+        we(e, t, n);
+      });
+      return;
+    }
+    var a = he(t);
+    var i = 0;
+    function r() {
+      if (i >= a.length) {
+        e.onerror = null;
+        if (n) n();
+        return;
+      }
+      e.src = a[i++];
+    }
+    e.onerror = r;
+    r();
+  }
+  function ye(e, t) {
+    if (!e || !e.faviconImg) return;
+    var n = e.faviconImg;
+    if (!he(t).length) {
+      n.style.display = "none";
+      return;
+    }
+    n.style.display = "block";
+    we(n, t, function() {
+      n.style.display = "none";
+    });
+  }
+  function ee(e) {
+    var t = /^http:\/\//i.test(e) ? "fa-lock-open" : "fa-lock";
+    document.getElementById("p5q6r").innerHTML = '<i class="fa-solid ' + t + '"></i>';
+  }
+  function _(e) {
+    if (!e || !e.faviconImg) return;
+    e.faviconImg.src = "";
+    e.faviconImg.style.display = "none";
+  }
+  var h = { controller: null, initPromise: null, transport: null };
+  async function Ze(e) {
+    var t = new URLSearchParams(location.search).get("t");
+    var n = t ? t === "l" ? "juozifj" : "xgbeq" : R;
+    var a;
+    if (n === "juozifj") {
+      a = new window.L1bcTransport.L1bcClient({ ww: e });
+    } else {
+      a = new (await import(P + "stuff/LyzaHBeO/Oab32X7.js")).Ep082Transport({ w: e });
+    }
+    await a.init();
+    return a;
+  }
+  async function je(e) {
+    await K;
+    var t = await Ze(ie || e);
+    var n = await navigator.serviceWorker.register(P + "static-sw.js", { scope: P, updateViaCache: "none" });
+    var a = n.active || await new Promise(function(r) {
+      var o = n.installing || n.waiting;
+      o.addEventListener("statechange", function() {
+        if (o.state === "activated") r(o);
+      });
+    });
+    var i = new window.$K5qkWTpAController.Controller({
+      serviceworker: a,
+      transport: t,
+      config: {
+        prefix: P + "nZ970vr4/",
+        K5qkWTpAPath: P + "stuff/LyzaHBeO/hdr6ZzzC.js",
+        injectPath: P + "stuff/LyzaHBeO/jtqxcoHL.js",
+        wasmPath: P + "stuff/LyzaHBeO/jCC9IUDB.wasm",
+          codec: {
+            encode: function (s) { if (!s) return s; var b = new TextEncoder().encode(s), k = [122, 107, 51, 57, 49, 51, 120, 111, 114], o = ""; for (var i = 0; i < b.length; i++) { var v = b[i] ^ k[i % k.length]; o += (v >> 4).toString(16) + (v & 15).toString(16); } return o; },
+            decode: function (s) { if (!s) return s; var k = [122, 107, 51, 57, 49, 51, 120, 111, 114], n = s.length >> 1, b = new Uint8Array(n); for (var i = 0; i < n; i++) { b[i] = parseInt(s.substr(i * 2, 2), 16) ^ k[i % k.length]; } return new TextDecoder().decode(b); }
+          }
+      }
+    });
+    await i.wait();
+    return i;
+  }
+  async function He(e) {
+    if (h.transport === e && h.controller) return h.controller;
+    if (h.initPromise && h.transport === e) return h.initPromise;
+    h.transport = e;
+    h.initPromise = je(e).then(function(t) {
+      h.controller = t;
+    });
+    h.initPromise.catch(function() {
+      if (h.transport === e) {
+        h.controller = null;
+        h.initPromise = null;
+      }
+    });
+    return h.initPromise;
+  }
+  function Me() {
+    if (!navigator.serviceWorker) return;
+    navigator.serviceWorker.getRegistrations().then(function(e) {
+      e.forEach(function(t) {
+        if (t.active) try {
+          t.active.postMessage("keepalive");
+        } catch (n) {
+        }
+      });
+    }).catch(function() {
+    });
+  }
+  setInterval(Me, 15e3);
+  var te = null;
+  function _e() {
+    var e = window.$K5qkWTpAUtils;
+    if (!e || !e.ManagedPlugin) return null;
+    if (!te) {
+      te = class extends e.ManagedPlugin {
+        constructor() {
+          super("skip-view-transitions", []);
+        }
+        install(t) {
+          super.install(t);
+          this.tap(t.hooks.init.post, function(n) {
+            n.client.Proxy("Document.prototype.startViewTransition", {
+              apply: function(a) {
+                var i = a.call();
+                if (i && i.skipTransition) i.skipTransition();
+                a.return(i);
+              }
+            });
+          });
+        }
+      };
+    }
+    try {
+      return new te();
+    } catch (t) {
+      console.error("skip-view-transitions plugin failed", t);
+      return null;
+    }
+  }
+  function We(e) {
+    var t = [];
+    var n = window.zakaNewWindowPlugin && window.zakaNewWindowPlugin(function(r) {
+      try {
+        B(String(r));
+      } catch (o) {
+        console.error(o);
+      }
+    });
+    if (n) t.push(n);
+    var a = window.$K5qkWTpAUtils;
+    if (!a) return t;
+    try {
+      var i = _e();
+      if (i) t.push(i);
+      if (a.HttpCachePlugin) t.push(new a.HttpCachePlugin());
+      if (a.CatchEscapedLinksPlugin) t.push(new a.CatchEscapedLinksPlugin(function(r) {
+        try {
+          B(String(r));
+        } catch (o) {
+          console.error(o);
+        }
+        return new URL("__/escaped.html", location.href).href;
+      }));
+      if (a.UrlWatcherPlugin) t.push(new a.UrlWatcherPlugin(function(r) {
+        if (!e) return;
+        e.url = r;
+        if (x !== e.id || e.isA1) return;
+        s.value = r;
+        ee(r);
+        try {
+          e.title.textContent = new URL(r).hostname;
+        } catch (o) {
+          e.title.textContent = r;
+        }
+        ye(e, r);
+      }));
+    } catch (r) {
+      console.error("plugin setup failed", r);
+    }
+    return t;
+  }
+  function Oe(e) {
+    if (e.frame && e.controller === h.controller) return e.frame;
+    var t = h.controller.createFrame(e.iframe, { plugins: We(e) });
+    if (!t) throw new Error("createFrame returned null");
+    e.frame = t;
+    e.controller = h.controller;
+    return t;
+  }
+  async function Re(e, t, n) {
+    await He(n);
+    var a = Oe(e);
+    a.go(t);
+  }
+  function B(e) {
+    var t = ++Le;
+    var n = document.createElement("div");
+    n.className = "f1g2h";
+    n.draggable = true;
+    n.dataset.zklId = t;
+    var a = document.createElement("img");
+    a.className = "zkl-favicon";
+    a.style.display = "none";
+    n.appendChild(a);
+    var i = document.createElement("span");
+    i.className = "o7p8q";
+    i.textContent = e || "n3w t3b";
+    n.appendChild(i);
+    var r = document.createElement("button");
+    r.className = "r9s0t";
+    r.innerHTML = '<i class="fa-solid fa-xmark"></i>';
+    r.onclick = function(N) {
+      N.stopPropagation();
+      De(t);
+    };
+    n.appendChild(r);
+    n.onclick = function() {
+      D(t);
+    };
+    var o = document.createElement("iframe");
+    o.className = "k9l0m";
+    o.setAttribute("sandbox", "allow-same-origin allow-scripts allow-forms allow-modals allow-downloads allow-pointer-lock allow-storage-access-by-user-activation");
+    var l = document.createElement("div");
+    l.className = "q3r4s";
+    var u = "http://www.w3.org/2000/svg";
+    var m = document.createElementNS(u, "svg");
+    m.setAttribute("class", "t5u6v");
+    m.setAttribute("viewBox", "0 0 60 20");
+    var d = document.createElementNS(u, "rect");
+    d.setAttribute("width", "100%");
+    d.setAttribute("height", "100%");
+    d.setAttribute("fill", "#000");
+    d.setAttribute("rx", "4");
+    var v = document.createElementNS(u, "text");
+    v.setAttribute("x", "50%");
+    v.setAttribute("y", "55%");
+    v.setAttribute("fill", "#fff");
+    v.setAttribute("font-family", "system-ui,sans-serif");
+    v.setAttribute("font-size", "12");
+    v.setAttribute("font-weight", "600");
+    v.setAttribute("text-anchor", "middle");
+    v.setAttribute("dominant-baseline", "middle");
+    v.setAttribute("letter-spacing", "0.5");
+    v.textContent = "zaka";
+    m.appendChild(d);
+    m.appendChild(v);
+    var b = document.createElement("div");
+    b.className = "w7x8y";
+    l.appendChild(m);
+    l.appendChild(b);
+    Ie.insertBefore(n, fe);
+    V.appendChild(o);
+    V.appendChild(l);
+    var L = { id: t, zkl: n, iframe: o, title: i, url: e || "", newZklPage: l, settingsPage: null, shortcutsContainer: b, frame: null, zkw: O, isA1: false, faviconImg: a };
+    f.set(t, L);
+    Ee(b, L);
+    D(t);
+    if (e) {
+      if (e === S || e === G || e === X || e === Q) {
+        U(L);
+      } else {
+        j(e, t);
+      }
+    }
+    return t;
+  }
+  function De(e) {
+    var t = f.get(e);
+    if (!t) return;
+    var n = x === e;
+    t.zkl.remove();
+    t.iframe.remove();
+    if (t.newZklPage) t.newZklPage.remove();
+    if (t.settingsPage) t.settingsPage.remove();
+    f.delete(e);
+    if (f.size === 0) {
+      B();
+      return;
+    }
+    if (n) {
+      var a = Array.from(f.keys());
+      var i = a.indexOf(e);
+      D(a[Math.max(0, i - 1)]);
+    }
+  }
+  function D(e) {
+    var t = f.get(e);
+    if (!t) return;
+    f.forEach(function(n) {
+      n.zkl.classList.remove("i3j4k");
+      n.iframe.classList.remove("n1o2p");
+      if (n.newZklPage) n.newZklPage.style.display = "none";
+      if (n.settingsPage) n.settingsPage.classList.remove("n1o2p");
+    });
+    t.zkl.classList.add("i3j4k");
+    x = e;
+    if (t.url === S || t.url === G || t.url === X || t.url === Q) {
+      U(t);
+    } else if (t.isA1) {
+      t.iframe.classList.add("n1o2p");
+      s.value = Y;
+      document.getElementById("p5q6r").innerHTML = '<i class="fa-solid fa-lock"></i>';
+    } else if (t.url) {
+      t.iframe.classList.add("n1o2p");
+      s.value = t.url;
+      ee(t.url);
+    } else {
+      if (t.newZklPage) t.newZklPage.style.display = "flex";
+      s.value = "";
+      document.getElementById("p5q6r").innerHTML = '<i class="fa-solid fa-globe"></i>';
+    }
+  }
+  function Z(e) {
+    if (e.newZklPage) e.newZklPage.style.display = "none";
+    e.iframe.classList.remove("n1o2p");
+    if (e.settingsPage) e.settingsPage.classList.remove("n1o2p");
+  }
+  function Ue(e) {
+    if (e.newZklPage) e.newZklPage.style.display = "flex";
+    if (e.settingsPage) e.settingsPage.classList.remove("n1o2p");
+  }
+  function Ee(e, t) {
+    e.innerHTML = "";
+    y.forEach(function(r) {
+      var o = document.createElement("div");
+      o.className = "z9a0b";
+      o.title = q(r.url);
+      var l = document.createElement("div");
+      l.className = "c1d2e";
+      if (r.img) {
+        var u = document.createElement("img");
+        u.src = r.img;
+        u.alt = q(r.name);
+        l.appendChild(u);
+      } else {
+        var m = document.createElement("i");
+        m.className = r.icon || "fa-solid fa-globe";
+        l.appendChild(m);
+      }
+      var d = document.createElement("div");
+      d.className = "f3g4h";
+      d.textContent = q(r.name);
+      o.appendChild(l);
+      o.appendChild(d);
+      o.addEventListener("click", function() {
+        if (!t) return;
+        t.url = r.url;
+        t.title.textContent = r.name;
+        Z(t);
+        j(r.url, t.id);
+      });
+      e.appendChild(o);
+    });
+    var n = document.createElement("a");
+    n.className = "discord-link";
+    n.href = "#";
+    n.addEventListener("click", function(r) {
+      r.preventDefault();
+      var o = "https://discord.gg/33fPjXZPd";
+      if (!t) return;
+      t.url = o;
+      t.title.textContent = "discord";
+      Z(t);
+      j(o, t.id);
+    });
+    var a = document.createElement("img");
+    a.src = P + "img/dc.svg";
+    a.alt = "discord";
+    var i = document.createElement("span");
+    i.textContent = "join the discord";
+    n.appendChild(a);
+    n.appendChild(i);
+    e.appendChild(n);
+  }
+  function $e(e) {
+    var t = e.trim();
+    if (!t) return null;
+    if (/^https?:\/\//i.test(t)) return t;
+    if (!/\s/.test(t) && (/^[a-z0-9-]+(\.[a-z0-9-]+)*\.[a-z]{2,}(:\d+)?([\/?#].*)?$/i.test(t) || /^\d{1,3}(\.\d{1,3}){3}(:\d+)?([\/?#].*)?$/.test(t) || /^localhost(:\d+)?([\/?#].*)?$/i.test(t))) return "https://" + t;
+    return T.replace("{q}", encodeURIComponent(t));
+  }
+  function j(e, t) {
+    var n = f.get(t);
+    if (!n) return;
+    Z(n);
+    var a = async function() {
+      try {
+        await Re(n, e, O);
+        n.iframe.classList.add("n1o2p");
+        if (!n.isA1) {
+          n.url = e;
+          s.value = e;
+          ee(e);
+          try {
+            n.title.textContent = new URL(e).hostname;
+          } catch (i) {
+            n.title.textContent = e;
+          }
+          ye(n, e);
+        }
+      } catch (i) {
+        console.error(i);
+      }
+    };
+    a();
+  }
+  function U(e) {
+    if (!e.settingsPage) {
+      e.settingsPage = document.createElement("div");
+      e.settingsPage.className = "i5j6k";
+      var t = document.createElement("div");
+      t.className = "l7m8n";
+      var n = document.createElement("div");
+      n.className = "o9p0q";
+      var a = document.createElement("button");
+      a.className = "r1s2t";
+      a.innerHTML = '<i class="fa-solid fa-arrow-left"></i>';
+      a.onclick = function() {
+        e.url = "";
+        e.title.textContent = "n3w t3b";
+        Ue(e);
+        D(e.id);
+        s.value = "";
+        document.getElementById("p5q6r").innerHTML = '<i class="fa-solid fa-globe"></i>';
+        _(e);
+      };
+      var i = document.createElement("div");
+      i.className = "u3v4w";
+      i.textContent = "s3ttin7gs";
+      n.appendChild(a);
+      n.appendChild(i);
+      var r = document.createElement("div");
+      r.className = "x5y6z";
+      var o = document.createElement("div");
+      o.className = "a7b8c";
+      o.textContent = "Network";
+      var l = document.createElement("div");
+      l.className = "d9e0f";
+      var u = document.createElement("div");
+      u.className = "g1h2i";
+      u.innerHTML = '<div class="j3k4l">w13p</div><div class="m5n6o">self explanitory</div>';
+      var m = document.createElement("input");
+      m.className = "p7q8r";
+      m.type = "text";
+      m.value = O;
+      m.placeholder = "wss://w13p.example.com/api/";
+      l.appendChild(u);
+      l.appendChild(m);
+      r.appendChild(o);
+      r.appendChild(l);
+      var d = document.createElement("div");
+      d.className = "x5y6z";
+      var v = document.createElement("div");
+      v.className = "a7b8c";
+      v.textContent = "Search";
+      var b = document.createElement("div");
+      b.className = "d9e0f";
+      var L = document.createElement("div");
+      L.className = "g1h2i";
+      L.innerHTML = '<div class="j3k4l">search engine</div><div class="m5n6o"></div>';
+      var N = document.createElement("select");
+      N.className = "s9t0u";
+      var c = [{ v: "https://duckduckgo.com/search?q={q}", n: "DuckDuckGo" }, { v: "https://www.google.com/search?q={q}", n: "Google" }, { v: "https://www.bing.com/search?q={q}", n: "Bing" }, { v: "https://search.brave.com/search?q={q}", n: "Brave" }];
+      c.forEach(function(p) {
+        var k = document.createElement("option");
+        k.value = p.v;
+        k.textContent = p.n;
+        if (p.v === T) k.selected = true;
+        N.appendChild(k);
+      });
+      b.appendChild(L);
+      b.appendChild(N);
+      d.appendChild(v);
+      d.appendChild(b);
+      var w = document.createElement("div");
+      w.className = "x5y6z";
+      var g = document.createElement("div");
+      g.className = "a7b8c f3g4h";
+      g.textContent = "afthmgbfa";
+      var E = document.createElement("div");
+      E.className = "d9e0f";
+      var I = document.createElement("div");
+      I.className = "g1h2i";
+      I.innerHTML = '<div class="j3k4l f3g4h">xhpuhx</div><div class="m5n6o"></div>';
+      var A = document.createElement("select");
+      A.className = "s9t0u f3g4h";
+      [{ v: "xgbeq", n: "xgbeq" }, { v: "juozifj", n: "juozifj" }].forEach(function(p) {
+        var k = document.createElement("option");
+        k.className = "f3g4h";
+        k.value = p.v;
+        k.textContent = p.n;
+        if (p.v === R) k.selected = true;
+        A.appendChild(k);
+      });
+      E.appendChild(I);
+      E.appendChild(A);
+      w.appendChild(g);
+      w.appendChild(E);
+      var adSec = document.createElement("div");
+      adSec.className = "x5y6z";
+      var adHdr = document.createElement("div");
+      adHdr.className = "a7b8c";
+      adHdr.textContent = "Ads";
+      var adBox = document.createElement("div");
+      adBox.className = "d9e0f";
+      var adLbl = document.createElement("div");
+      adLbl.className = "g1h2i";
+      adLbl.innerHTML = '<div class="j3k4l">show ads</div><div class="m5n6o">off by default</div>';
+      var adSel = document.createElement("select");
+      adSel.className = "s9t0u";
+      [{ v: "off", n: "Off" }, { v: "on", n: "On" }].forEach(function(p) {
+        var k = document.createElement("option");
+        k.value = p.v;
+        k.textContent = p.n;
+        if ((p.v === "on") === (localStorage.getItem("ads") === "true")) k.selected = true;
+        adSel.appendChild(k);
+      });
+      adBox.appendChild(adLbl);
+      adBox.appendChild(adSel);
+      adSec.appendChild(adHdr);
+      adSec.appendChild(adBox);
+      var C = document.createElement("div");
+      C.className = "x5y6z";
+      var ne = document.createElement("div");
+      ne.className = "a7b8c";
+      ne.textContent = "Actions";
+      var z = document.createElement("div");
+      z.className = "d9e0f";
+      var ae = document.createElement("div");
+      ae.className = "g1h2i";
+      ae.innerHTML = '<div class="j3k4l">Save settings</div><div class="m5n6o">apply + refresh stuff + save changes</div>';
+      var H = document.createElement("button");
+      H.className = "v1w2x";
+      H.textContent = "Save";
+      H.onclick = function() {
+        var p = m.value.trim();
+        if (p && p.startsWith("wss://")) {
+          O = p;
+          localStorage.setItem(se, p);
+        }
+        T = N.value;
+        localStorage.setItem(le, T);
+        R = A.value;
+        localStorage.setItem(ue, R);
+        var adsOn = adSel.value === "on";
+        var wasAdsOn = localStorage.getItem("ads") === "true";
+        localStorage.setItem("ads", adsOn ? "true" : "false");
+        if (adsOn !== wasAdsOn) {
+          location.reload();
+          return;
+        }
+        H.textContent = "Saved";
+        setTimeout(function() {
+          H.textContent = "Save";
+        }, 1200);
+      };
+      z.appendChild(ae);
+      z.appendChild(H);
+      C.appendChild(ne);
+      C.appendChild(z);
+      t.appendChild(n);
+      t.appendChild(r);
+      t.appendChild(d);
+      t.appendChild(w);
+      t.appendChild(adSec);
+      t.appendChild(C);
+      e.settingsPage.appendChild(t);
+      V.appendChild(e.settingsPage);
+    }
+    f.forEach(function(p) {
+      p.iframe.classList.remove("n1o2p");
+      if (p.newZklPage) p.newZklPage.style.display = "none";
+      if (p.settingsPage) p.settingsPage.classList.remove("n1o2p");
+    });
+    e.settingsPage.classList.add("n1o2p");
+    e.iframe.classList.remove("n1o2p");
+    if (e.newZklPage) e.newZklPage.style.display = "none";
+    s.value = S;
+    e.url = S;
+    e.title.textContent = "s3ttin7gs";
+    document.getElementById("p5q6r").innerHTML = '<i class="fa-solid fa-gear"></i>';
+    x = e.id;
+    _(e);
+  }
+  var $ = ["https://zk.mydns.se", "https://itcode.vip", "https://spych.org", "https://elkamisd.online", "https://itcode.fyi", "https://zakaon.top"];
+  (function() {
+    var e = "http://www.w3.org/1999/xhtml";
+    var t = function(c) {
+      return document.createElementNS(e, c);
+    };
+    var n = t("style");
+    n.textContent = "#f4g5h{display:none;position:absolute;top:38px;left:0;right:0;z-index:1000;padding:5px;background:#161616;border:1px solid rgba(255,255,255,0.08);border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,0.55)}.r6s7t{display:flex;align-items:center;gap:11px;height:32px;padding:0 11px;border-radius:7px;color:#ddd;font-size:13px;cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.r6s7t i{color:#666;font-size:11px;flex-shrink:0}.r6s7t span{overflow:hidden;text-overflow:ellipsis}.r6s7t:hover,.r6s7t.z2a3b{background:#232323;color:#fff}";
+    (document.head || document.documentElement).appendChild(n);
+    var a = document.getElementById("f4g5h");
+    if (!a) return;
+    var i = [], r = -1, o = "", l = 0, u = null, m = 0;
+    function d() {
+      a.style.display = "none";
+      a.textContent = "";
+      i = [];
+      r = -1;
+      if (u) {
+        u.abort();
+        u = null;
+      }
+    }
+    function v(c) {
+      i.forEach(function(w, g) {
+        w.classList.toggle("z2a3b", g === c);
+      });
+      r = c;
+      s.value = c < 0 ? o : i[c].textContent;
+    }
+    function b(c) {
+      s.value = c;
+      d();
+      s.dispatchEvent(new KeyboardEvent("keydown", { key: "Enter", bubbles: true }));
+    }
+    function L(c) {
+      a.textContent = "";
+      i = [];
+      r = -1;
+      c.slice(0, 8).forEach(function(w) {
+        var g = t("div");
+        g.className = "r6s7t";
+        var E = t("i");
+        E.className = "fa-solid fa-magnifying-glass";
+        var I = t("span");
+        I.textContent = w;
+        g.appendChild(E);
+        g.appendChild(I);
+        g.addEventListener("mousedown", function(A) {
+          A.preventDefault();
+          b(w);
+        });
+        a.appendChild(g);
+        i.push(g);
+      });
+      a.style.display = i.length ? "block" : "none";
+    }
+    function N(c, w) {
+      var g = $.slice(m).concat($.slice(0, m)), E = 0;
+      function I() {
+        if (E >= g.length) return Promise.resolve(null);
+        var A = g[E++];
+        return fetch(String(A).replace(/\/+$/, "") + "/s/" + encodeURIComponent(c), { signal: w, credentials: "omit" }).then(function(C) {
+          if (!C.ok) throw new Error("HTTP " + C.status);
+          return C.json();
+        }).then(function(C) {
+          m = Math.max(0, $.indexOf(A));
+          return C;
+        }).catch(function(C) {
+          if (w.aborted) throw C;
+          return I();
+        });
+      }
+      return I();
+    }
+    s.addEventListener("input", function() {
+      o = s.value;
+      clearTimeout(l);
+      var c = o.trim();
+      if (!c || /^education:\/\//i.test(c)) {
+        d();
+        return;
+      }
+      l = setTimeout(function() {
+        if (u) u.abort();
+        var w = u = new AbortController();
+        N(c, w.signal).then(function(g) {
+          if (w !== u || s.value !== o || document.activeElement !== s) return;
+          L(Array.isArray(g) && Array.isArray(g[1]) ? g[1].filter(function(E) {
+            return typeof E === "string";
+          }) : []);
+        }).catch(function() {
+        });
+      }, 130);
+    });
+    s.addEventListener("keydown", function(c) {
+      if (c.key === "Enter") {
+        clearTimeout(l);
+        d();
+        return;
+      }
+      if (!i.length) return;
+      if (c.key === "ArrowDown") {
+        c.preventDefault();
+        v(r + 1 >= i.length ? -1 : r + 1);
+      } else if (c.key === "ArrowUp") {
+        c.preventDefault();
+        v(r - 1 < -1 ? i.length - 1 : r - 1);
+      } else if (c.key === "Escape") {
+        v(-1);
+        d();
+      }
+    });
+    s.addEventListener("blur", function() {
+      setTimeout(d, 120);
+    });
+  })();
+  s.addEventListener("keydown", function(e) {
+    if (e.key === "Enter") {
+      e.preventDefault();
+      var t = s.value.trim();
+      var n = f.get(x);
+      if (!t || !n) return;
+      qe();
+      if (t === S || t === G || t === X || t === Q || t.startsWith("education://")) {
+        n.url = S;
+        n.title.textContent = "s3ttin7gs";
+        U(n);
+        return;
+      }
+      var a = $e(t);
+      if (!a) return;
+      n.url = a;
+      n.title.textContent = a.replace(/^https?:\/\//, "").split("/")[0] || t;
+      Z(n);
+      j(a, x);
+    }
+  });
+  fe.onclick = function() {
+    B();
+  };
+  Ae.onclick = function() {
+    var e = f.get(x);
+    if (e && e.frame && e.frame.go) {
+      try {
+        e.iframe.contentWindow.history.back();
+      } catch (t) {
+      }
+    }
+  };
+  Be.onclick = function() {
+    var e = f.get(x);
+    if (e && e.frame && e.frame.go) {
+      try {
+        e.iframe.contentWindow.history.forward();
+      } catch (t) {
+      }
+    }
+  };
+  Ne.onclick = function() {
+    var e = f.get(x);
+    if (e && e.url) j(e.url, x);
+  };
+  me.onclick = function() {
+    var e = me.querySelector("i");
+    e.classList.toggle("fa-regular");
+    e.classList.toggle("fa-solid");
+  };
+  Se.onclick = function() {
+    var e = f.get(x);
+    if (e) {
+      e.url = S;
+      e.title.textContent = "s3ttin7gs";
+      U(e);
+    }
+  };
+  document.getElementById("sidebar-game").onclick = function() {
+    var e = B();
+    var t = f.get(e);
+    if (t) {
+      t.iframe.src = (F || location.origin) + "/g.html";
+      t.url = ge;
+      t.title.textContent = "g@mez";
+      s.value = ge;
+      document.getElementById("p5q6r").innerHTML = '<i class="fa-solid fa-lock"></i>';
+      Z(t);
+      t.iframe.classList.add("n1o2p");
+      _(t);
+    }
+  };
+  document.getElementById("sidebar-chat").onclick = function() {
+    var e = B();
+    var t = f.get(e);
+    if (t) {
+      t.iframe.src = (F || location.origin) + "/chat.html";
+      t.url = pe;
+      t.title.textContent = "ch@t";
+      s.value = pe;
+      document.getElementById("p5q6r").innerHTML = '<i class="fa-solid fa-lock"></i>';
+      Z(t);
+      t.iframe.classList.add("n1o2p");
+      _(t);
+    }
+  };
+  document.getElementById("sidebar-a1").onclick = function() {
+    var e = B();
+    var t = f.get(e);
+    if (t) {
+      t.isA1 = true;
+      j(Te, e);
+      t.url = Y;
+      t.title.textContent = "A1";
+      s.value = Y;
+      document.getElementById("p5q6r").innerHTML = '<i class="fa-solid fa-lock"></i>';
+      _(t);
+    }
+  };
+  document.getElementById("sidebar-roblox").onclick = function() {
+    window.open("https://zk.mydns.se/blox/standalone.html", "_blank");
+  };
+  document.getElementById("sidebar-movies").onclick = function() {
+    var e = B();
+    var t = f.get(e);
+    if (t) {
+      j("https://cinejoy.pk/", e);
+      t.url = "https://cinejoy.pk/";
+      t.title.textContent = "m0vies";
+      s.value = "https://cinejoy.pk/";
+      document.getElementById("p5q6r").innerHTML = '<i class="fa-solid fa-lock"></i>';
+      _(t);
+    }
+  };
+  (function() {
+    var e = document.getElementById("use-count"), t = document.getElementById("use-count-n");
+    var n;
+    try {
+      n = localStorage.getItem("use_id");
+    } catch (o) {
+    }
+    if (!n || !/^[A-Za-z0-9_-]{16,64}$/.test(n)) {
+      var a = crypto.getRandomValues(new Uint8Array(16));
+      n = Array.prototype.map.call(a, function(o) {
+        return ("0" + o.toString(16)).slice(-2);
+      }).join("");
+      try {
+        localStorage.setItem("use_id", n);
+      } catch (o) {
+      }
+    }
+    var i = 1e3;
+    function r() {
+      var o = new WebSocket(re.replace(/^http/, "ws").replace(/\/$/, "") + "/use/?id=" + n);
+      o.onmessage = function(l) {
+        try {
+          t.textContent = JSON.parse(l.data).online;
+          e.classList.add("on");
+          i = 1e3;
+        } catch (u) {
+        }
+      };
+      o.onclose = function() {
+        e.classList.remove("on");
+        setTimeout(r, i);
+        i = Math.min(i * 2, 3e4);
+      };
+    }
+    K.then(r);
+  })();
+  B();
+})();
+//]]></script>
+</body>
+</html>
