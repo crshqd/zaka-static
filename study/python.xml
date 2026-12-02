@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Python — ITCode</title>
+  <meta name="description" content="Learn Python basics: variables, loops, functions, and files." />
+  <link rel="stylesheet" href="../styles-code.css" />
+</head>
+<body>
+<header><div class="header-inner">
+  <a href="../index.xml" class="logo"><span>IT</span>Code</a>
+  <nav><a href="../index.xml">Home</a><a href="../index.xml#programming">Programming</a><a href="../index.xml#networking">Networking</a><a href="../index.xml#other">Other</a></nav>
+</div></header>
+<main>
+<article class="lesson">
+<span class="label">Programming</span>
+<h1>Python</h1>
+<p>Python is a general-purpose programming language known for readable syntax. It's a common first language because you can get useful programs running quickly without much ceremony.</p>
+<h2>Variables and types</h2>
+<p>A variable is a name that points at a value. Python figures out the type for you.</p>
+<pre><code>name = &quot;Ada&quot;
+age = 36
+height = 1.70
+is_student = False</code></pre>
+<h2>Conditions and loops</h2>
+<p>Use <code>if</code> to make decisions and <code>for</code>/<code>while</code> to repeat work.</p>
+<pre><code>for i in range(3):
+    if i % 2 == 0:
+        print(i, &quot;is even&quot;)
+    else:
+        print(i, &quot;is odd&quot;)</code></pre>
+<h2>Functions</h2>
+<p>A function groups code you want to reuse. It takes inputs (arguments) and can return a value.</p>
+<pre><code>def greet(name):
+    return &quot;Hello, &quot; + name
+
+print(greet(&quot;world&quot;))</code></pre>
+<h2>Lists and files</h2>
+<p>Lists hold ordered collections. Reading a file is a few lines:</p>
+<pre><code>lines = open(&quot;notes.txt&quot;).read().splitlines()
+for line in lines:
+    print(line)</code></pre>
+
+<div class="lesson-nav"><a href="../index.xml">← Back to all tutorials</a></div>
+</article>
+</main>
+<footer><div class="footer-inner"><span>ITCode</span><span>Programming &amp; technology tutorials</span></div></footer>
+</body>
+</html>

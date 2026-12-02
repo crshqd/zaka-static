@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HTML &amp; CSS — ITCode</title>
+  <meta name="description" content="How web pages are structured with HTML and styled with CSS." />
+  <link rel="stylesheet" href="../styles-code.css" />
+</head>
+<body>
+<header><div class="header-inner">
+  <a href="../index.xml" class="logo"><span>IT</span>Code</a>
+  <nav><a href="../index.xml">Home</a><a href="../index.xml#programming">Programming</a><a href="../index.xml#networking">Networking</a><a href="../index.xml#other">Other</a></nav>
+</div></header>
+<main>
+<article class="lesson">
+<span class="label">Web</span>
+<h1>HTML &amp; CSS</h1>
+<p>HTML describes the structure of a page; CSS controls how it looks. Together they are the foundation every website is built on.</p>
+<h2>HTML elements</h2>
+<p>An element is a tag with content. Tags nest to form a tree.</p>
+<pre><code>&lt;article&gt;
+  &lt;h1&gt;Title&lt;/h1&gt;
+  &lt;p&gt;A paragraph of text.&lt;/p&gt;
+&lt;/article&gt;</code></pre>
+<h2>CSS basics</h2>
+<p>A CSS rule selects elements and sets properties.</p>
+<pre><code>p {
+  color: #333;
+  line-height: 1.6;
+}</code></pre>
+<h2>Layout</h2>
+<p>Modern layouts use Flexbox and Grid to arrange elements responsively, so the page adapts from phones to desktops.</p>
+
+<div class="lesson-nav"><a href="../index.xml">← Back to all tutorials</a></div>
+</article>
+</main>
+<footer><div class="footer-inner"><span>ITCode</span><span>Programming &amp; technology tutorials</span></div></footer>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TLS / HTTPS — ITCode</title>
+  <meta name="description" content="Encryption, certificates, and secure connections." />
+  <link rel="stylesheet" href="../styles-code.css" />
+</head>
+<body>
+<header><div class="header-inner">
+  <a href="../index.xml" class="logo"><span>IT</span>Code</a>
+  <nav><a href="../index.xml">Home</a><a href="../index.xml#programming">Programming</a><a href="../index.xml#networking">Networking</a><a href="../index.xml#other">Other</a></nav>
+</div></header>
+<main>
+<article class="lesson">
+<span class="label">Networking</span>
+<h1>TLS / HTTPS</h1>
+<p>TLS is what puts the S in HTTPS. It encrypts the connection between your browser and a server so nobody in between can read or tamper with the data.</p>
+<h2>The handshake</h2>
+<p>Before any page data flows, the two sides agree on encryption keys. The server proves its identity with a certificate.</p>
+<h2>Certificates</h2>
+<p>A certificate is issued by a trusted authority and ties a public key to a domain name. Your browser checks it so you know you're really talking to the site you asked for.</p>
+<h2>Why it matters</h2>
+<p>Without TLS, anyone on the same network could read passwords and messages in transit. HTTPS makes that infeasible.</p>
+
+<div class="lesson-nav"><a href="../index.xml">← Back to all tutorials</a></div>
+</article>
+</main>
+<footer><div class="footer-inner"><span>ITCode</span><span>Programming &amp; technology tutorials</span></div></footer>
+</body>
+</html>

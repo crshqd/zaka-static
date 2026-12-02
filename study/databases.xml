@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Databases — ITCode</title>
+  <meta name="description" content="How applications store and retrieve data." />
+  <link rel="stylesheet" href="../styles-code.css" />
+</head>
+<body>
+<header><div class="header-inner">
+  <a href="../index.xml" class="logo"><span>IT</span>Code</a>
+  <nav><a href="../index.xml">Home</a><a href="../index.xml#programming">Programming</a><a href="../index.xml#networking">Networking</a><a href="../index.xml#other">Other</a></nav>
+</div></header>
+<main>
+<article class="lesson">
+<span class="label">Data</span>
+<h1>Databases</h1>
+<p>A database stores data in an organized way so programs can save it, search it, and update it reliably — even with many users at once.</p>
+<h2>Tables</h2>
+<p>Relational databases keep data in tables of rows and columns, a bit like a spreadsheet but with strict types and relationships between tables.</p>
+<h2>Why not just files</h2>
+<p>Databases handle concurrent access, fast lookups over huge data, and guarantees that a half-finished change never corrupts your data.</p>
+
+<div class="lesson-nav"><a href="../index.xml">← Back to all tutorials</a></div>
+</article>
+</main>
+<footer><div class="footer-inner"><span>ITCode</span><span>Programming &amp; technology tutorials</span></div></footer>
+</body>
+</html>

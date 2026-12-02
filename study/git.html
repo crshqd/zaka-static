@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Git — ITCode</title>
+  <meta name="description" content="Track changes with commits, branches, and remotes.">
+  <link rel="stylesheet" href="../styles-code.css">
+</head>
+<body>
+<header><div class="header-inner">
+  <a href="../" class="logo"><span>IT</span>Code</a>
+  <nav><a href="../">Home</a><a href="../#programming">Programming</a><a href="../#networking">Networking</a><a href="../#other">Other</a></nav>
+</div></header>
+<main>
+<article class="lesson">
+<span class="label">Tools</span>
+<h1>Git</h1>
+<p>Git is a version control system. It records snapshots of your project so you can review history, work in parallel, and undo mistakes.</p>
+<h2>The basic loop</h2>
+<pre><code>git add .
+git commit -m &quot;Describe the change&quot;
+git push</code></pre>
+<h2>Branches</h2>
+<p>A branch is an independent line of work. You merge it back when it's ready.</p>
+<pre><code>git checkout -b feature
+# ...make changes...
+git checkout main
+git merge feature</code></pre>
+<h2>Remotes</h2>
+<p>A remote is a copy of the repository hosted elsewhere (like a server). <code>push</code> sends commits to it; <code>pull</code> brings new ones down.</p>
+
+<div class="lesson-nav"><a href="../">← Back to all tutorials</a></div>
+</article>
+</main>
+<footer><div class="footer-inner"><span>ITCode</span><span>Programming &amp; technology tutorials</span></div></footer>
+</body>
+</html>

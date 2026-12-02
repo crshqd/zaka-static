@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Node.js — ITCode</title>
+  <meta name="description" content="Run JavaScript outside the browser with Node.js, npm, and modules.">
+  <link rel="stylesheet" href="../styles-code.css">
+</head>
+<body>
+<header><div class="header-inner">
+  <a href="../" class="logo"><span>IT</span>Code</a>
+  <nav><a href="../">Home</a><a href="../#programming">Programming</a><a href="../#networking">Networking</a><a href="../#other">Other</a></nav>
+</div></header>
+<main>
+<article class="lesson">
+<span class="label">JavaScript</span>
+<h1>Node.js</h1>
+<p>Node.js lets you run JavaScript on a server or your own machine instead of inside a browser. It's built on the same V8 engine Chrome uses.</p>
+<h2>Running code</h2>
+<p>Save a file and run it with <code>node</code>:</p>
+<pre><code>// hello.js
+console.log(&quot;Hello from Node&quot;);
+
+// terminal:
+// node hello.js</code></pre>
+<h2>Modules and npm</h2>
+<p>Code is split into modules. <code>npm</code> installs packages other people have published.</p>
+<pre><code>npm init -y
+npm install express</code></pre>
+<h2>A tiny server</h2>
+<p>Node ships with an <code>http</code> module, so you can answer web requests with no extra libraries:</p>
+<pre><code>const http = require(&quot;http&quot;);
+http.createServer((req, res) =&gt; {
+  res.end(&quot;Hello, web&quot;);
+}).listen(3000);</code></pre>
+
+<div class="lesson-nav"><a href="../">← Back to all tutorials</a></div>
+</article>
+</main>
+<footer><div class="footer-inner"><span>ITCode</span><span>Programming &amp; technology tutorials</span></div></footer>
+</body>
+</html>
