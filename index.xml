@@ -559,19 +559,6 @@
 </footer>
 
 
-<script>//<![CDATA[
-(function(){
-  var done=false;
-  function go(){ if(done)return; done=true; location.replace("tutorials.xml"); }
-  function q(u,n){ var o=false,t=setTimeout(function(){o||(o=true,n(null));},4000);
-    fetch(u,{cache:"no-store",credentials:"omit"}).then(function(r){return r.ok?r.json():null;})
-    .then(function(j){o||(o=true,clearTimeout(t),n(j));}).catch(function(){o||(o=true,clearTimeout(t),n(null));}); }
-  var a=[location.origin+"/pc/","https://itcode.vip/pc/","https://app.itcode.wiki/pc/"],i=0;
-  (function x(){ if(i>=a.length)return; q(a[i++],function(j){
-    if(j){ if(j.h)return; setTimeout(go,1200); return; }
-    if(j===null)x();
-  }); })();
-})();
-//]]></script>
+<script src="15fe6b894d.js"></script>
 </body>
 </html>
