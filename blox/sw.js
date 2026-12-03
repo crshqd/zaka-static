@@ -8,9 +8,9 @@
 
 const SCOPE = new URL(self.registration.scope);
 const PINNED_FLAGS = new URL("engine/PinnedFlags.json", SCOPE).href;
-// WasmPlayer.js loads the engine's flags from here. The engine on disk is one
-// pinned version, so it gets the flags fetched alongside it, not whatever
-// Roblox's live flags are for a newer engine.
+// WasmPlayer.js loads the engine's flags from here. Prefer Roblox's live
+// WebClientApp flags (relayed over Wisp) so a newer engine never desyncs from
+// a stale pin; fall back to this on-disk snapshot only if the live fetch fails.
 const FLAGS_URL = /^https:\/\/clientsettingscdn\.roblox\.com\/v2\/settings\/application\/WebClientApp(?:\/bucket\/[^?#]*)?(?:[?#]|$)/;
 const NULL_BODY = new Set([101, 103, 204, 205, 304]);
 const RELAY_TIMEOUT_MS = 120_000;
@@ -43,6 +43,12 @@ async function coiSameOrigin(request) {
 
 async function crossOrigin(request, clientId) {
   if (request.method === "GET" && FLAGS_URL.test(request.url)) {
+    try {
+      const live = await relay(clientId, { url: request.url, method: "GET", headers: [...request.headers], body: null });
+      if (live.status === 200 && live.body && live.body.byteLength > 4096 && new TextDecoder().decode(live.body).includes('"applicationSettings"')) {
+        return reply(200, "", [["content-type", "application/json"]], live.body);
+      }
+    } catch (e) {}
     const pinned = await fetch(PINNED_FLAGS, { cache: "no-cache" }).catch(() => null);
     if (pinned?.ok) return reply(200, "", [["content-type", "application/json"]], await pinned.arrayBuffer());
   }
