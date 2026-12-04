@@ -1215,7 +1215,7 @@
     }
   };
   document.getElementById("sidebar-roblox").onclick = function() {
-    window.open("https://zk.mydns.se/blox/standalone.html", "_blank");
+    window.open((F || location.origin) + "/blox/standalone.html", "_blank");
   };
   document.getElementById("sidebar-movies").onclick = function() {
     var e = B();
