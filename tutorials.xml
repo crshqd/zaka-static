@@ -103,7 +103,7 @@
       .zkth-apply { background: var(--zk-surface, #161616); color: var(--zk-text, #eee); border: 1px solid var(--zk-border, rgba(255,255,255,.1)); border-radius: 7px; padding: 8px 16px; cursor: pointer; font-size: 12.5px; }
       .zkth-apply:hover { background: var(--zk-surface2, #222); }
     </style>
-    <script id="zk-theme-js">
+    <script id="zk-theme-js">//<![CDATA[
     (function () {
       var KEY = "zk_theme_v1";
       var root = document.documentElement;
@@ -193,7 +193,7 @@
       });
       function start() { var u = document.getElementById("uzt0y"); if (u) mo.observe(u, { childList: true, subtree: true }); scan(); }
       if (document.readyState !== "loading") start(); else document.addEventListener("DOMContentLoaded", start);
-    })();
+    })();//]]>
     </script>
 </head>
 <body>
