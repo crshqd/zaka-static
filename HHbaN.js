@@ -1,5 +1,5 @@
-importScripts('/stuff/loz2PSkv/WBv0kYC0.js');
-importScripts("/js/h.js");
+importScripts('stuff/loz2PSkv/WBv0kYC0.js');
+importScripts("js/h.js");
  
 const blockedKeywords = _c.theBadKeywords;
  
