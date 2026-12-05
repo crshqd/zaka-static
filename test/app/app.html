@@ -1335,8 +1335,8 @@
     var t = E();
     var e = v.get(t);
     if (e) {
-      e.iframe.src = (zkApps || location.origin) + ke;
-      e.localPage = (zkApps || location.origin) + ke;
+      e.iframe.src = location.origin + zkBASE.replace(/\/$/, "") + ke;
+      e.localPage = location.origin + zkBASE.replace(/\/$/, "") + ke;
       e.url = se;
       e.title.textContent = "zaka";
       d.value = se;
