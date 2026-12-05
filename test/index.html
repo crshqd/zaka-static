@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>thin-loader test</title>
+<style>
+  body { font-family: system-ui, sans-serif; background: #0a0a12; color: #e8e8f0; padding: 2rem; line-height: 1.6; }
+  h1 { font-size: 1.3rem; }
+  #log div { margin: 4px 0; }
+  .ok { color: #7CFFB2; }
+  .bad { color: #ff6b6b; }
+  code { background: #1a1a28; padding: 2px 6px; border-radius: 4px; }
+</style>
+</head>
+<body>
+<h1>zaka-static thin-loader test</h1>
+<p>Local files here: <code>index.html</code> + <code>sw.js</code> only. The asset below lives only in <code>assets2026@jsdelivr</code>.</p>
+<div id="log"></div>
+<script>
+  var log = function (m, c) { var d = document.createElement("div"); d.innerHTML = m; if (c) d.className = c; document.getElementById("log").appendChild(d); };
+  (async function () {
+    if (!("serviceWorker" in navigator)) { log("no service worker support", "bad"); return; }
+    log("registering SW…");
+    try { await navigator.serviceWorker.register("sw.js", { scope: "./" }); } catch (e) { log("register failed: " + e.message, "bad"); return; }
+    await navigator.serviceWorker.ready;
+    if (!navigator.serviceWorker.controller) { log("claiming control… reloading once"); setTimeout(function () { location.reload(); }, 400); return; }
+    log("SW controlling ✓", "ok");
+    log("loading <code>asset/probe.js</code> through the SW…");
+    await new Promise(function (res, rej) { var s = document.createElement("script"); s.src = "asset/probe.js"; s.onload = res; s.onerror = rej; document.head.appendChild(s); }).catch(function () { log("script load FAILED (SRI reject or fetch fail)", "bad"); });
+    if (window.__assetOK) {
+      log("asset executed ✓ → <code>" + JSON.stringify(window.__assetOK) + "</code>", "ok");
+      log("&lt;html data-asset&gt; = <code>" + document.documentElement.getAttribute("data-asset") + "</code>");
+      var r = await fetch("asset/probe.js");
+      log("X-Asset-Source header = <code>" + r.headers.get("X-Asset-Source") + "</code>");
+      log("<b>PASS — asset served from the CDN repo via the SW, SRI-verified. Deploy surface = 2 files.</b>", "ok");
+    } else {
+      log("asset did not execute — PoC failed", "bad");
+    }
+  })();
+</script>
+</body>
+</html>
