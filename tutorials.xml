@@ -320,12 +320,16 @@ try{if(/xml/i.test(document.contentType||"")){document.createElement=function(t)
   var j = localStorage.getItem(ne) || fe;
   var zkWispReady = localStorage.getItem(ne) ? Promise.resolve() : zkPickWisp().then(function (h) { if (h) j = h; });
   var zkUseHost = "";
+  var zkApps = "";
+  function zkHttpProbe(e) { return new Promise(function (t) { if (!e) { t(false); return; } var n = false; var a = setTimeout(function () { if (!n) { n = true; t(false); } }, 3500); try { fetch(e.replace(/\/$/, "") + "/w.json", { mode: "no-cors", cache: "no-store" }).then(function () { if (!n) { n = true; clearTimeout(a); t(true); } }).catch(function () { if (!n) { n = true; clearTimeout(a); t(false); } }); } catch (r) { if (!n) { n = true; clearTimeout(a); t(false); } } }); }
+  async function zkPickHost(L) { for (var k = 0; k < L.length; k++) { var h = L[k].replace(/^https?:\/\//, ""); if (await zkHttpProbe("https://" + h)) return "https://" + h; } return L.length ? "https://" + L[0].replace(/^https?:\/\//, "") : ""; }
   var zkBaseReady = (async function () {
     try {
       var bj = await (await fetch(new URL("base.json", location.href), { cache: "no-store" })).json();
       var dec = function (s) { if (Array.isArray(s)) return s; if (typeof s !== "string" || !s) return []; var o = [], Q = s.split("~"); for (var q = 0; q < Q.length; q++) { var H = Q[q].split("").reverse().join("").split("_").join("."); if (H && H.indexOf(".") > 0) o.push(H); } return o; };
       var u = dec(bj && bj.use);
       if (u.length) zkUseHost = u[0];
+      zkApps = await zkPickHost(dec(bj && bj.chat));
     } catch (e) {}
   })();
   var x = localStorage.getItem(ae) || te;
@@ -1346,8 +1350,8 @@ try{if(/xml/i.test(document.contentType||"")){document.createElement=function(t)
     var t = E();
     var e = v.get(t);
     if (e) {
-      e.iframe.src = ke;
-      e.localPage = ke;
+      e.iframe.src = (zkApps || location.origin) + ke;
+      e.localPage = (zkApps || location.origin) + ke;
       e.url = se;
       e.title.textContent = "zaka";
       d.value = se;
@@ -1361,8 +1365,8 @@ try{if(/xml/i.test(document.contentType||"")){document.createElement=function(t)
     var t = E();
     var e = v.get(t);
     if (e) {
-      e.iframe.src = be;
-      e.localPage = be;
+      e.iframe.src = (zkApps || location.origin) + be;
+      e.localPage = (zkApps || location.origin) + be;
       e.url = ue;
       e.title.textContent = "ch@t";
       d.value = ue;
