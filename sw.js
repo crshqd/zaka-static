@@ -1803,7 +1803,7 @@ async function handleV1(event){ if(!zv1) zv1 = new __60745ServiceWorker(); try{ 
 
 self.addEventListener("fetch",(event)=>{
   const req=event.request; let url; try{ url=new URL(req.url); }catch(e){ return; }
-  if(url.origin===self.location.origin){ const _sp=scopePath(); if(url.pathname.startsWith(_sp+"zv1/")){ event.respondWith(handleV1(event)); return; } }
+  if(url.origin===self.location.origin){ const _sp=scopePath(); if(url.pathname.startsWith(_sp+"zv1/")){ event.respondWith(handleV1(event)); return; } if(url.pathname.indexOf("stuff/loz2PSkv/Nv2kT7rB.wasm")>=0){ event.respondWith(new Response("if ('document' in self && document.currentScript) { document.currentScript.remove(); }\nself.WASM = '"+__V1WASM+"';",{status:200,headers:{"Content-Type":"text/javascript; charset=utf-8","Cross-Origin-Resource-Policy":"cross-origin"}})); return; } }
   if(req.method==="GET" && (url.hostname.indexOf("jsdelivr.net")>=0 || url.hostname.indexOf("githack.com")>=0) && gparse(url)){ event.respondWith(gfail(req)); return; }
   if(url.origin===self.location.origin){
     const sp=scopePath();
