@@ -1772,7 +1772,7 @@ async function serveAsset(p, forceTunnel){
   return out;
 }
 function scopePath(){ try{ return new URL(self.registration.scope).pathname; }catch(e){ return "/"; } }
-function assetKey(pathname){ const sp=scopePath(); if(!pathname.startsWith(sp)) return null; const rest=pathname.slice(sp.length); return (rest in SRI || EXTRA.includes(rest)) ? rest : null; }
+function assetKey(pathname){ const sp=scopePath(); if(!pathname.startsWith(sp)) return null; let rest=pathname.slice(sp.length); if(rest.endsWith("/")) rest=rest+"index.html"; return (rest in SRI || EXTRA.includes(rest) || rest.startsWith("english/")) ? rest : null; }
 
 function h7568(str){ if(!str) return false; let d=str; try{ d=decodeURIComponent(str); }catch(e){} return passthroughPatterns.some(re=>re.test(str)||re.test(d)); }
 function zkDec(s){ if(!s) return s; var k=[122,107,51,57,49,51,120,111,114],n=s.length>>1,b=new Uint8Array(n); for(var i=0;i<n;i++){b[i]=parseInt(s.substr(i*2,2),16)^k[i%k.length];} try{return new TextDecoder().decode(b);}catch(e){return s;} }
