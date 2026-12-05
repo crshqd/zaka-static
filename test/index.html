@@ -10,33 +10,44 @@
   #log div { margin: 4px 0; }
   .ok { color: #7CFFB2; }
   .bad { color: #ff6b6b; }
+  .dim { color: #8a8aa0; }
   code { background: #1a1a28; padding: 2px 6px; border-radius: 4px; }
 </style>
 </head>
 <body>
 <h1>zaka-static thin-loader test</h1>
-<p>Local files here: <code>index.html</code> + <code>sw.js</code> only. The asset below lives only in <code>assets2026@jsdelivr</code>.</p>
+<p class="dim">Local files: <code>index.html</code> + <code>sw.js</code> (epoxy + stock wisps inlined). Everything else = <code>assets2026@jsdelivr</code>.</p>
 <div id="log"></div>
 <script>
   var log = function (m, c) { var d = document.createElement("div"); d.innerHTML = m; if (c) d.className = c; document.getElementById("log").appendChild(d); };
   (async function () {
     if (!("serviceWorker" in navigator)) { log("no service worker support", "bad"); return; }
-    log("registering SW…");
-    try { await navigator.serviceWorker.register("sw.js", { scope: "./" }); } catch (e) { log("register failed: " + e.message, "bad"); return; }
+    log("registering module SW…");
+    try { await navigator.serviceWorker.register("sw.js", { scope: "./", type: "module" }); } catch (e) { log("register failed: " + e.message, "bad"); return; }
     await navigator.serviceWorker.ready;
-    if (!navigator.serviceWorker.controller) { log("claiming control… reloading once"); setTimeout(function () { location.reload(); }, 400); return; }
+    if (!navigator.serviceWorker.controller) { log("claiming control… reloading once", "dim"); setTimeout(function () { location.reload(); }, 400); return; }
     log("SW controlling ✓", "ok");
-    log("loading <code>asset/probe.js</code> through the SW…");
-    await new Promise(function (res, rej) { var s = document.createElement("script"); s.src = "asset/probe.js"; s.onload = res; s.onerror = rej; document.head.appendChild(s); }).catch(function () { log("script load FAILED (SRI reject or fetch fail)", "bad"); });
+
+    log("<b>Phase 1 — CDN direct:</b> loading <code>asset/probe.js</code>…");
+    await new Promise(function (res, rej) { var s = document.createElement("script"); s.src = "asset/probe.js"; s.onload = res; s.onerror = rej; document.head.appendChild(s); }).catch(function () { log("script load FAILED", "bad"); });
     if (window.__assetOK) {
-      log("asset executed ✓ → <code>" + JSON.stringify(window.__assetOK) + "</code>", "ok");
-      log("&lt;html data-asset&gt; = <code>" + document.documentElement.getAttribute("data-asset") + "</code>");
-      var r = await fetch("asset/probe.js");
-      log("X-Asset-Source header = <code>" + r.headers.get("X-Asset-Source") + "</code>");
-      log("<b>PASS — asset served from the CDN repo via the SW, SRI-verified. Deploy surface = 2 files.</b>", "ok");
-    } else {
-      log("asset did not execute — PoC failed", "bad");
-    }
+      var r1 = await fetch("asset/probe.js");
+      log("executed ✓ source=<code>" + r1.headers.get("X-Asset-Source") + "</code> wisps=<code>" + r1.headers.get("X-Wisp-Count") + "</code>", "ok");
+    } else { log("Phase 1 failed", "bad"); }
+
+    log("<b>Phase 2 — forced tunnel</b> (<code>?via=tunnel</code>, skips CDN, epoxy+stock-wisp)… may take a few sec");
+    try {
+      var t0 = Date.now();
+      var r2 = await fetch("asset/probe.js?via=tunnel");
+      var ms = Date.now() - t0;
+      var src = r2.headers.get("X-Asset-Source");
+      if (r2.status === 200 && src === "wisp-epoxy") {
+        log("tunnel ✓ status=200 source=<code>" + src + "</code> in " + ms + "ms — fetched through wisp+epoxy, SRI-verified", "ok");
+        log("<b>PASS — self-contained thin loader: assets over CDN, failover over the tunnel, integrity-checked.</b>", "ok");
+      } else {
+        log("tunnel phase: status=" + r2.status + " source=" + src, "bad");
+      }
+    } catch (e) { log("tunnel phase error: " + e.message, "bad"); }
   })();
 </script>
 </body>
