@@ -613,11 +613,62 @@
     await i.init();
     return i;
   }
-  var $ = null, L = null;
+  var engKey = "zkeng";
+  var ENGINE = localStorage.getItem(engKey) || "v2";
+  var ZKCODEC = {
+    encode: function (s) { if (!s) return s; var b = new TextEncoder().encode(s), k = [122, 107, 51, 57, 49, 51, 120, 111, 114], o = ""; for (var i = 0; i < b.length; i++) { var v = b[i] ^ k[i % k.length]; o += (v >> 4).toString(16) + (v & 15).toString(16); } return o; },
+    decode: function (s) { if (!s) return s; var k = [122, 107, 51, 57, 49, 51, 120, 111, 114]; function hx(str) { var n = str.length >> 1, b = new Uint8Array(n); for (var i = 0; i < n; i++) { b[i] = parseInt(str.substr(i * 2, 2), 16) ^ k[i % k.length]; } try { return new TextDecoder().decode(b); } catch (e) { return str; } } function hl(str) { var h = 0; while (h < str.length && "0123456789abcdefABCDEF".indexOf(str.charAt(h)) >= 0) h++; return h - (h % 2); } var h = hl(s), out = hx(s.slice(0, h)), rest = s.slice(h); if (rest.charAt(0) === "#") { var hh = hl(rest.slice(1)); if (hh > 0) return out + "#" + hx(rest.substr(1, hh)) + rest.slice(1 + hh); } return out + rest; }
+  };
+  function zkLoadScript(src) {
+    return new Promise(function(res, rej) {
+      if (document.querySelector('script[data-zk="' + src + '"]')) return res();
+      var sc = document.createElement("script");
+      sc.src = src; sc.setAttribute("data-zk", src);
+      sc.onload = function() { res(); }; sc.onerror = rej;
+      document.head.appendChild(sc);
+    });
+  }
+  function zkEnsureIDB() {
+    return new Promise(function(resolve) {
+      try {
+        var req = indexedDB.open("__60745", 1);
+        req.onupgradeneeded = function() {
+          var db = req.result;
+          ["config", "cookies", "publicSuffixList", "redirectTrackers", "referrerPolicies"].forEach(function(nm) {
+            if (!db.objectStoreNames.contains(nm)) db.createObjectStore(nm);
+          });
+        };
+        req.onsuccess = function() { try { req.result.close(); } catch (e) {} resolve(); };
+        req.onerror = function() { resolve(); };
+        req.onblocked = function() { resolve(); };
+      } catch (e) { resolve(); }
+    });
+  }
+  var _zkv1c = null, _zkv1t = null;
+  async function makeV1(t) {
+    await zkLoadScript(zkBASE + "stuff/loz2PSkv/Rt4nJ8vL.js");
+    await zkLoadScript(zkBASE + "stuff/loz2PSkv/Kp7mWx2Q.js");
+    await zkEnsureIDB();
+    if (!_zkv1c) {
+      var LC = __60745LoadController();
+      _zkv1c = new LC.__60745Controller({ prefix: zkBASE + "zv1/", files: { wasm: zkBASE + "stuff/loz2PSkv/Nv2kT7rB.wasm", all: zkBASE + "stuff/loz2PSkv/Kp7mWx2Q.js", sync: zkBASE + "stuff/loz2PSkv/Lh8gP4sW.js" }, codec: ZKCODEC });
+      await _zkv1c.init();
+    }
+    await navigator.serviceWorker.ready;
+    if (!_zkv1t) {
+      var conn = new window.__83677.__83677Connection(zkBASE + "stuff/loz2PSkv/Zc9bH3yD.js");
+      _zkv1t = conn.__050862(location.origin + zkBASE + "stuff/loz2PSkv/Qw5dF6xM.mjs", [{ wisp: t }]);
+    }
+    await _zkv1t;
+    return _zkv1c;
+  }
+  var $ = null, L = null, $eng = null;
   function Le(t) {
-    if (L && $ === t) return L;
+    if (L && $ === t && $eng === ENGINE) return L;
     $ = t;
+    $eng = ENGINE;
     L = async function() {
+      if (ENGINE === "v1") return await makeV1(t);
       var e = await Ie(t);
       var n = await navigator.serviceWorker.ready;
       var i = n.active;
@@ -849,6 +900,7 @@
     e.iframe.remove();
     if (e.newZklPage) e.newZklPage.remove();
     if (e.settingsPage) e.settingsPage.remove();
+    if (e._zkpoll) clearInterval(e._zkpoll);
     v.delete(t);
     if (v.size === 0) {
       E();
@@ -978,6 +1030,20 @@
           n.frame = l.createFrame(n.iframe, { plugins: qe(n) });
           if (!n.frame) throw new Error("createFrame returned null");
           n.controller = l;
+          if (ENGINE === "v1" && typeof n.frame.addEventListener === "function") {
+            var zkBar = function (u) {
+              if (!u || n.isA1 || u === n.lastUrl) return;
+              n.url = u; n.lastUrl = u;
+              try { n.title.textContent = new URL(u).hostname; } catch (e) { n.title.textContent = u; }
+              me(n, u);
+              if (n.iframe && n.iframe.classList.contains("p2tra")) { d.value = u; _(u); }
+            };
+            n.frame.addEventListener("urlchange", function (ev) { zkBar(ev && ev.url); });
+            if (n._zkpoll) clearInterval(n._zkpoll);
+            n._zkpoll = setInterval(function () {
+              try { var u = n.frame && n.frame.url; if (u) zkBar(u); } catch (e) {}
+            }, 800);
+          }
         }
         n.lastUrl = t;
         n.frame.go(t);
@@ -1091,6 +1157,25 @@
       W.appendChild(R);
       A.appendChild(Q);
       A.appendChild(W);
+      var engRow = document.createElement("div");
+      engRow.className = "cu3hm";
+      var engLbl = document.createElement("div");
+      engLbl.className = "h7lt9";
+      engLbl.innerHTML = '<div class="wbq5w irf6u">khdyx</div><div class="h8k83">swap v2/v1 if a site won’t load</div>';
+      var ENG = document.createElement("select");
+      ENG.className = "ktqkv irf6u";
+      [{ v: "v2", n: "g2" }, { v: "v1", n: "g1" }].forEach(function(g) {
+        var w = document.createElement("option");
+        w.className = "irf6u";
+        w.value = g.v;
+        w.textContent = g.n;
+        if (g.v === ENGINE) w.selected = true;
+        ENG.appendChild(w);
+      });
+      ENG.onchange = function() { ENGINE = ENG.value; try { localStorage.setItem(engKey, ENGINE); } catch (e) {} };
+      engRow.appendChild(engLbl);
+      engRow.appendChild(ENG);
+      A.appendChild(engRow);
       var adSec = document.createElement("div");
       adSec.className = "cjxl3";
       var adHdr = document.createElement("div");
