@@ -320,9 +320,377 @@
         gap: 5px;
       }
     }
-  </style>
+  * {
+  box-sizing: border-box;
+}
 
-  <script src="index.js"></script>
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #f7f7f5;
+  color: #222;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+header {
+  height: 62px;
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+  display: flex;
+  align-items: center;
+  padding: 0 32px;
+}
+
+.header-inner {
+  width: 100%;
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 21px;
+  font-weight: bold;
+  letter-spacing: -0.5px;
+}
+
+.logo span {
+  color: #2864d7;
+}
+
+nav {
+  display: flex;
+  gap: 24px;
+  font-size: 14px;
+  color: #555;
+}
+
+nav a:hover {
+  color: #111;
+}
+
+main {
+  max-width: 1100px;
+  margin: auto;
+  padding: 55px 25px 80px;
+}
+
+.intro {
+  max-width: 720px;
+  margin-bottom: 65px;
+}
+
+.intro h1 {
+  margin: 0 0 15px;
+  font-size: 42px;
+  line-height: 1.15;
+  letter-spacing: -1.5px;
+  font-weight: 700;
+}
+
+.intro p {
+  margin: 0;
+  max-width: 650px;
+  color: #666;
+  font-size: 17px;
+}
+
+section {
+  margin-bottom: 65px;
+}
+
+.section-title {
+  margin-bottom: 22px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.section-title h2 {
+  display: inline;
+  margin: 0;
+  font-size: 25px;
+  letter-spacing: -0.5px;
+}
+
+.section-title p {
+  display: inline;
+  margin-left: 12px;
+  color: #888;
+  font-size: 14px;
+}
+
+.tutorials {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.tutorial {
+  background: white;
+  border: 1px solid #ddd;
+  padding: 23px;
+  transition: border-color 0.15s, transform 0.15s;
+}
+
+.tutorial:hover {
+  border-color: #aaa;
+  transform: translateY(-2px);
+}
+
+.tutorial h3 {
+  margin: 0 0 7px;
+  font-size: 19px;
+}
+
+.tutorial p {
+  margin: 0 0 14px;
+  color: #666;
+  font-size: 14px;
+  max-width: 500px;
+}
+
+.read {
+  color: #2864d7;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.label {
+  display: block;
+  margin-bottom: 8px;
+  color: #888;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+}
+
+.featured {
+  background: #20252b;
+  color: white;
+  padding: 30px;
+  margin-bottom: 65px;
+}
+
+.featured .label {
+  color: #aeb6c0;
+}
+
+.featured h2 {
+  margin: 0 0 8px;
+  font-size: 27px;
+}
+
+.featured p {
+  margin: 0 0 18px;
+  color: #c4c9cf;
+  max-width: 650px;
+}
+
+.featured a {
+  display: inline-block;
+  padding: 9px 15px;
+  background: white;
+  color: #20252b;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.network-list {
+  background: white;
+  border: 1px solid #ddd;
+}
+
+.network-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 17px 20px;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.network-item:last-child {
+  border-bottom: none;
+}
+
+.network-item:hover {
+  background: #fafafa;
+}
+
+.network-name {
+  font-weight: bold;
+}
+
+.network-description {
+  color: #777;
+  font-size: 13px;
+  margin-top: 2px;
+}
+
+.arrow {
+  color: #2864d7;
+  font-size: 18px;
+}
+
+.quick-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.quick-links a {
+  background: white;
+  border: 1px solid #d8d8d8;
+  padding: 9px 14px;
+  font-size: 13px;
+  color: #444;
+}
+
+.quick-links a:hover {
+  border-color: #aaa;
+  color: #111;
+}
+
+footer {
+  border-top: 1px solid #ddd;
+  background: white;
+  padding: 28px 25px;
+  color: #777;
+  font-size: 13px;
+}
+
+.footer-inner {
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+}
+
+article.lesson {
+  max-width: 760px;
+}
+
+article.lesson h1 {
+  font-size: 36px;
+  letter-spacing: -1px;
+  margin: 0 0 6px;
+}
+
+article.lesson .label {
+  margin-bottom: 14px;
+}
+
+article.lesson h2 {
+  font-size: 23px;
+  margin: 40px 0 10px;
+  letter-spacing: -0.3px;
+}
+
+article.lesson p {
+  color: #333;
+  margin: 0 0 16px;
+}
+
+article.lesson ul {
+  color: #333;
+  margin: 0 0 16px;
+}
+
+article.lesson li {
+  margin-bottom: 6px;
+}
+
+article.lesson pre {
+  background: #20252b;
+  color: #e6e6e6;
+  padding: 16px 18px;
+  overflow-x: auto;
+  border-radius: 6px;
+  font: 13px/1.6 "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+  margin: 0 0 18px;
+}
+
+article.lesson code {
+  background: #ececea;
+  padding: 1px 5px;
+  border-radius: 4px;
+  font: 13px "SFMono-Regular", Consolas, Menlo, monospace;
+}
+
+article.lesson pre code {
+  background: none;
+  padding: 0;
+}
+
+.lesson-nav {
+  margin: 44px 0 0;
+  padding-top: 18px;
+  border-top: 1px solid #ddd;
+  font-size: 14px;
+}
+
+.lesson-nav a {
+  color: #2864d7;
+  font-weight: bold;
+}
+
+@media (max-width: 700px) {
+  header {
+    padding: 0 18px;
+  }
+
+  nav {
+    display: none;
+  }
+
+  main {
+    padding: 40px 18px 60px;
+  }
+
+  .intro h1 {
+    font-size: 34px;
+  }
+
+  .tutorials {
+    grid-template-columns: 1fr;
+  }
+
+  .section-title p {
+    display: block;
+    margin: 3px 0 0;
+  }
+
+  .network-item {
+    gap: 15px;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  article.lesson h1 {
+    font-size: 29px;
+  }
+}
+
+/* inlined lessons */
+.lesson-page{display:none}
+.lesson-page:target{display:block}
+body:has(.lesson-page:target) .decoy-home{display:none}
+</style>
+
+  
   <link rel="canonical" href="https://zakaon.top">
 </head>
 
@@ -347,7 +715,7 @@
   </div>
 </header>
 
-<main>
+<main class="decoy-home">
 
   <div class="intro">
     <h1>ITCode</h1>
@@ -375,7 +743,7 @@
   how your browser talks to a server.
 </p>
 
-<a href="study/http.html">Read the HTTP tutorial →</a>
+<a href="#lesson-http">Read the HTTP tutorial →</a>
 
 
   </div>
@@ -390,7 +758,7 @@
 
 <div class="tutorials">
 
-  <a href="study/python.html" class="tutorial">
+  <a href="#lesson-python" class="tutorial">
     <span class="label">Programming</span>
     <h3>Python</h3>
     <p>
@@ -400,7 +768,7 @@
     <span class="read">Read tutorial →</span>
   </a>
 
-  <a href="study/node.html" class="tutorial">
+  <a href="#lesson-node" class="tutorial">
     <span class="label">JavaScript</span>
     <h3>Node.js</h3>
     <p>
@@ -410,7 +778,7 @@
     <span class="read">Read tutorial →</span>
   </a>
 
-  <a href="study/javascript.html" class="tutorial">
+  <a href="#lesson-javascript" class="tutorial">
     <span class="label">Web</span>
     <h3>JavaScript</h3>
     <p>
@@ -420,7 +788,7 @@
     <span class="read">Read tutorial →</span>
   </a>
 
-  <a href="study/html.html" class="tutorial">
+  <a href="#lesson-html" class="tutorial">
     <span class="label">Web</span>
     <h3>HTML & CSS</h3>
     <p>
@@ -430,7 +798,7 @@
     <span class="read">Read tutorial →</span>
   </a>
 
-  <a href="study/git.html" class="tutorial">
+  <a href="#lesson-git" class="tutorial">
     <span class="label">Tools</span>
     <h3>Git</h3>
     <p>
@@ -440,7 +808,7 @@
     <span class="read">Read tutorial →</span>
   </a>
 
-  <a href="study/apis.html" class="tutorial">
+  <a href="#lesson-apis" class="tutorial">
     <span class="label">Web</span>
     <h3>APIs</h3>
     <p>
@@ -465,7 +833,7 @@
 
 <div class="network-list">
 
-  <a href="study/tcp.html" class="network-item">
+  <a href="#lesson-tcp" class="network-item">
     <div>
       <div class="network-name">TCP/IP</div>
       <div class="network-description">
@@ -476,7 +844,7 @@
     <div class="arrow">→</div>
   </a>
 
-  <a href="study/http.html" class="network-item">
+  <a href="#lesson-http" class="network-item">
     <div>
       <div class="network-name">HTTP</div>
       <div class="network-description">
@@ -487,7 +855,7 @@
     <div class="arrow">→</div>
   </a>
 
-  <a href="study/dns.html" class="network-item">
+  <a href="#lesson-dns" class="network-item">
     <div>
       <div class="network-name">DNS</div>
       <div class="network-description">
@@ -498,7 +866,7 @@
     <div class="arrow">→</div>
   </a>
 
-  <a href="study/tls.html" class="network-item">
+  <a href="#lesson-tls" class="network-item">
     <div>
       <div class="network-name">TLS / HTTPS</div>
       <div class="network-description">
@@ -509,7 +877,7 @@
     <div class="arrow">→</div>
   </a>
 
-  <a href="study/websockets.html" class="network-item">
+  <a href="#lesson-websockets" class="network-item">
     <div>
       <div class="network-name">WebSockets</div>
       <div class="network-description">
@@ -534,16 +902,16 @@
 </div>
 
 <div class="quick-links">
-  <a href="study/linux.html">Linux</a>
-  <a href="study/cli.html">Command Line</a>
-  <a href="study/databases.html">Databases</a>
-  <a href="study/sql.html">SQL</a>
-  <a href="study/json.html">JSON</a>
-  <a href="study/ssh.html">SSH</a>
-  <a href="study/security.html">Web Security</a>
-  <a href="study/servers.html">Web Servers</a>
-  <a href="study/cookies.html">Cookies</a>
-  <a href="study/caching.html">Caching</a>
+  <a href="#lesson-linux">Linux</a>
+  <a href="#lesson-cli">Command Line</a>
+  <a href="#lesson-databases">Databases</a>
+  <a href="#lesson-sql">SQL</a>
+  <a href="#lesson-json">JSON</a>
+  <a href="#lesson-ssh">SSH</a>
+  <a href="#lesson-security">Web Security</a>
+  <a href="#lesson-servers">Web Servers</a>
+  <a href="#lesson-cookies">Cookies</a>
+  <a href="#lesson-caching">Caching</a>
 </div>
 
 
@@ -551,6 +919,387 @@
 
 </main>
 
+<section class="lesson-page" id="lesson-apis">
+<article class="lesson">
+<span class="label">Web</span>
+<h1>APIs</h1>
+<p>An API (Application Programming Interface) is a way for programs to talk to each other. On the web, that usually means sending HTTP requests and getting structured data back.</p>
+<h2>Endpoints</h2>
+<p>Each URL an API exposes is an endpoint. You send a request and get a response.</p>
+<pre><code>GET https://api.example.com/users/42</code></pre>
+<h2>JSON</h2>
+<p>Most web APIs return JSON — a simple text format for structured data.</p>
+<pre><code>{
+  &quot;id&quot;: 42,
+  &quot;name&quot;: &quot;Ada&quot;,
+  &quot;active&quot;: true
+}</code></pre>
+<h2>Making a request</h2>
+<pre><code>const res = await fetch(&quot;https://api.example.com/users/42&quot;);
+const user = await res.json();
+console.log(user.name);</code></pre>
+
+<div class="lesson-nav"><a href="#">← Back to all tutorials</a></div>
+</article>
+</section>
+<section class="lesson-page" id="lesson-caching">
+<article class="lesson">
+<span class="label">Web</span>
+<h1>Caching</h1>
+<p>Caching means keeping a copy of something so you don't have to fetch or compute it again. It's one of the most effective ways to make websites fast.</p>
+<h2>Browser cache</h2>
+<p>Your browser saves images, scripts, and styles so revisiting a page doesn't re-download everything.</p>
+<h2>Cache headers</h2>
+<p>Servers use headers like <code>Cache-Control</code> to say how long a response may be reused before it must be fetched fresh.</p>
+
+<div class="lesson-nav"><a href="#">← Back to all tutorials</a></div>
+</article>
+</section>
+<section class="lesson-page" id="lesson-cli">
+<article class="lesson">
+<span class="label">Tools</span>
+<h1>Command Line</h1>
+<p>The command line lets you control a computer by typing commands instead of clicking. It's fast, scriptable, and the standard way to work on servers.</p>
+<h2>Moving around</h2>
+<pre><code>pwd        # where am I
+ls -la     # list files
+cd folder  # change directory</code></pre>
+<h2>Working with files</h2>
+<pre><code>cp a.txt b.txt   # copy
+mv b.txt c.txt   # rename/move
+rm c.txt         # delete</code></pre>
+
+<div class="lesson-nav"><a href="#">← Back to all tutorials</a></div>
+</article>
+</section>
+<section class="lesson-page" id="lesson-cookies">
+<article class="lesson">
+<span class="label">Web</span>
+<h1>Cookies</h1>
+<p>HTTP is stateless — each request stands alone. Cookies are small pieces of data a site stores in your browser so it can recognize you on the next request.</p>
+<h2>How they work</h2>
+<p>The server sends a <code>Set-Cookie</code> header; the browser returns that cookie on future requests to the same site.</p>
+<h2>Common uses</h2>
+<ul><li>Staying logged in</li><li>Remembering preferences</li><li>Shopping carts</li></ul>
+<h2>Privacy</h2>
+<p>Because cookies can track activity, browsers give users control over them and laws often require sites to ask for consent.</p>
+
+<div class="lesson-nav"><a href="#">← Back to all tutorials</a></div>
+</article>
+</section>
+<section class="lesson-page" id="lesson-databases">
+<article class="lesson">
+<span class="label">Data</span>
+<h1>Databases</h1>
+<p>A database stores data in an organized way so programs can save it, search it, and update it reliably — even with many users at once.</p>
+<h2>Tables</h2>
+<p>Relational databases keep data in tables of rows and columns, a bit like a spreadsheet but with strict types and relationships between tables.</p>
+<h2>Why not just files</h2>
+<p>Databases handle concurrent access, fast lookups over huge data, and guarantees that a half-finished change never corrupts your data.</p>
+
+<div class="lesson-nav"><a href="#">← Back to all tutorials</a></div>
+</article>
+</section>
+<section class="lesson-page" id="lesson-dns">
+<article class="lesson">
+<span class="label">Networking</span>
+<h1>DNS</h1>
+<p>DNS, the Domain Name System, is the internet's phone book. It translates a name people can remember into the numeric IP address computers use.</p>
+<h2>The lookup</h2>
+<p>When you type a domain, your computer asks a DNS resolver for its address. The resolver works down from the root servers to the one responsible for that name.</p>
+<h2>Record types</h2>
+<ul><li><b>A</b> — an IPv4 address</li><li><b>AAAA</b> — an IPv6 address</li><li><b>CNAME</b> — an alias to another name</li><li><b>MX</b> — where email should go</li></ul>
+<h2>Caching</h2>
+<p>Answers are cached for a while (the TTL) so repeat lookups are fast and the system isn't overwhelmed.</p>
+
+<div class="lesson-nav"><a href="#">← Back to all tutorials</a></div>
+</article>
+</section>
+<section class="lesson-page" id="lesson-git">
+<article class="lesson">
+<span class="label">Tools</span>
+<h1>Git</h1>
+<p>Git is a version control system. It records snapshots of your project so you can review history, work in parallel, and undo mistakes.</p>
+<h2>The basic loop</h2>
+<pre><code>git add .
+git commit -m &quot;Describe the change&quot;
+git push</code></pre>
+<h2>Branches</h2>
+<p>A branch is an independent line of work. You merge it back when it's ready.</p>
+<pre><code>git checkout -b feature
+# ...make changes...
+git checkout main
+git merge feature</code></pre>
+<h2>Remotes</h2>
+<p>A remote is a copy of the repository hosted elsewhere (like a server). <code>push</code> sends commits to it; <code>pull</code> brings new ones down.</p>
+
+<div class="lesson-nav"><a href="#">← Back to all tutorials</a></div>
+</article>
+</section>
+<section class="lesson-page" id="lesson-html">
+<article class="lesson">
+<span class="label">Web</span>
+<h1>HTML &amp; CSS</h1>
+<p>HTML describes the structure of a page; CSS controls how it looks. Together they are the foundation every website is built on.</p>
+<h2>HTML elements</h2>
+<p>An element is a tag with content. Tags nest to form a tree.</p>
+<pre><code>&lt;article&gt;
+  &lt;h1&gt;Title&lt;/h1&gt;
+  &lt;p&gt;A paragraph of text.&lt;/p&gt;
+&lt;/article&gt;</code></pre>
+<h2>CSS basics</h2>
+<p>A CSS rule selects elements and sets properties.</p>
+<pre><code>p {
+  color: #333;
+  line-height: 1.6;
+}</code></pre>
+<h2>Layout</h2>
+<p>Modern layouts use Flexbox and Grid to arrange elements responsively, so the page adapts from phones to desktops.</p>
+
+<div class="lesson-nav"><a href="#">← Back to all tutorials</a></div>
+</article>
+</section>
+<section class="lesson-page" id="lesson-http">
+<article class="lesson">
+<span class="label">Networking</span>
+<h1>HTTP</h1>
+<p>HTTP is the protocol browsers use to ask servers for pages and other resources. Every time you load a site, your browser sends HTTP requests.</p>
+<h2>Requests</h2>
+<p>A request has a method, a path, and headers.</p>
+<pre><code>GET /index.html HTTP/1.1
+Host: example.com
+Accept: text/html</code></pre>
+<h2>Responses</h2>
+<p>The server replies with a status code and the content.</p>
+<pre><code>HTTP/1.1 200 OK
+Content-Type: text/html
+
+&lt;!doctype html&gt;...</code></pre>
+<h2>Status codes</h2>
+<ul><li><b>200</b> OK — success</li><li><b>301/302</b> — redirect</li><li><b>404</b> — not found</li><li><b>500</b> — server error</li></ul>
+
+<div class="lesson-nav"><a href="#">← Back to all tutorials</a></div>
+</article>
+</section>
+<section class="lesson-page" id="lesson-javascript">
+<article class="lesson">
+<span class="label">Web</span>
+<h1>JavaScript</h1>
+<p>JavaScript runs in every web browser and makes pages interactive — responding to clicks, updating content, and talking to servers.</p>
+<h2>The DOM</h2>
+<p>The Document Object Model is the page represented as objects you can read and change.</p>
+<pre><code>const title = document.querySelector(&quot;h1&quot;);
+title.textContent = &quot;Updated!&quot;;</code></pre>
+<h2>Events</h2>
+<p>You react to user actions by listening for events.</p>
+<pre><code>button.addEventListener(&quot;click&quot;, () =&gt; {
+  console.log(&quot;clicked&quot;);
+});</code></pre>
+<h2>Promises and async</h2>
+<p>Network calls return later, so JavaScript uses promises and <code>async</code>/<code>await</code> to handle them without freezing the page.</p>
+<pre><code>async function load() {
+  const res = await fetch(&quot;/data.json&quot;);
+  const data = await res.json();
+  console.log(data);
+}</code></pre>
+
+<div class="lesson-nav"><a href="#">← Back to all tutorials</a></div>
+</article>
+</section>
+<section class="lesson-page" id="lesson-json">
+<article class="lesson">
+<span class="label">Data</span>
+<h1>JSON</h1>
+<p>JSON (JavaScript Object Notation) is a lightweight way to represent structured data as text. It's the most common format for web APIs.</p>
+<h2>The shape</h2>
+<pre><code>{
+  &quot;title&quot;: &quot;Intro to JSON&quot;,
+  &quot;tags&quot;: [&quot;web&quot;, &quot;data&quot;],
+  &quot;published&quot;: true,
+  &quot;views&quot;: 1200
+}</code></pre>
+<h2>Why it won</h2>
+<p>It's human-readable, maps cleanly to objects and arrays in most languages, and is simple enough to parse anywhere.</p>
+
+<div class="lesson-nav"><a href="#">← Back to all tutorials</a></div>
+</article>
+</section>
+<section class="lesson-page" id="lesson-linux">
+<article class="lesson">
+<span class="label">Systems</span>
+<h1>Linux</h1>
+<p>Linux is a free, open-source operating system that runs most of the world's servers. If you use the web, you're talking to Linux machines constantly.</p>
+<h2>The file system</h2>
+<p>Everything lives under a single root, <code>/</code>. Your files are usually under <code>/home</code>, programs under <code>/usr/bin</code>, and configuration under <code>/etc</code>.</p>
+<h2>Permissions</h2>
+<p>Each file has an owner and permissions controlling who can read, write, or run it — a core part of how Linux stays secure.</p>
+
+<div class="lesson-nav"><a href="#">← Back to all tutorials</a></div>
+</article>
+</section>
+<section class="lesson-page" id="lesson-node">
+<article class="lesson">
+<span class="label">JavaScript</span>
+<h1>Node.js</h1>
+<p>Node.js lets you run JavaScript on a server or your own machine instead of inside a browser. It's built on the same V8 engine Chrome uses.</p>
+<h2>Running code</h2>
+<p>Save a file and run it with <code>node</code>:</p>
+<pre><code>// hello.js
+console.log(&quot;Hello from Node&quot;);
+
+// terminal:
+// node hello.js</code></pre>
+<h2>Modules and npm</h2>
+<p>Code is split into modules. <code>npm</code> installs packages other people have published.</p>
+<pre><code>npm init -y
+npm install express</code></pre>
+<h2>A tiny server</h2>
+<p>Node ships with an <code>http</code> module, so you can answer web requests with no extra libraries:</p>
+<pre><code>const http = require(&quot;http&quot;);
+http.createServer((req, res) =&gt; {
+  res.end(&quot;Hello, web&quot;);
+}).listen(3000);</code></pre>
+
+<div class="lesson-nav"><a href="#">← Back to all tutorials</a></div>
+</article>
+</section>
+<section class="lesson-page" id="lesson-python">
+<article class="lesson">
+<span class="label">Programming</span>
+<h1>Python</h1>
+<p>Python is a general-purpose programming language known for readable syntax. It's a common first language because you can get useful programs running quickly without much ceremony.</p>
+<h2>Variables and types</h2>
+<p>A variable is a name that points at a value. Python figures out the type for you.</p>
+<pre><code>name = &quot;Ada&quot;
+age = 36
+height = 1.70
+is_student = False</code></pre>
+<h2>Conditions and loops</h2>
+<p>Use <code>if</code> to make decisions and <code>for</code>/<code>while</code> to repeat work.</p>
+<pre><code>for i in range(3):
+    if i % 2 == 0:
+        print(i, &quot;is even&quot;)
+    else:
+        print(i, &quot;is odd&quot;)</code></pre>
+<h2>Functions</h2>
+<p>A function groups code you want to reuse. It takes inputs (arguments) and can return a value.</p>
+<pre><code>def greet(name):
+    return &quot;Hello, &quot; + name
+
+print(greet(&quot;world&quot;))</code></pre>
+<h2>Lists and files</h2>
+<p>Lists hold ordered collections. Reading a file is a few lines:</p>
+<pre><code>lines = open(&quot;notes.txt&quot;).read().splitlines()
+for line in lines:
+    print(line)</code></pre>
+
+<div class="lesson-nav"><a href="#">← Back to all tutorials</a></div>
+</article>
+</section>
+<section class="lesson-page" id="lesson-security">
+<article class="lesson">
+<span class="label">Web</span>
+<h1>Web Security</h1>
+<p>Web security is about protecting sites and their users from attacks. A few ideas cover most of the basics every developer should know.</p>
+<h2>Validate input</h2>
+<p>Never trust data from a user. Checking and escaping input is how sites prevent injection attacks that would otherwise run unintended code.</p>
+<h2>Use HTTPS</h2>
+<p>Encrypting traffic with TLS stops attackers on the network from reading or altering data in transit.</p>
+<h2>Authentication</h2>
+<p>Store passwords hashed (never in plain text) and keep sessions safe so accounts can't be hijacked.</p>
+
+<div class="lesson-nav"><a href="#">← Back to all tutorials</a></div>
+</article>
+</section>
+<section class="lesson-page" id="lesson-servers">
+<article class="lesson">
+<span class="label">Web</span>
+<h1>Web Servers</h1>
+<p>A web server is a program that waits for HTTP requests and sends back responses — the pages, images, and data that make up a website.</p>
+<h2>The job</h2>
+<p>It listens on a port, matches the requested path to a file or an application, and returns the result with the right headers.</p>
+<h2>Common servers</h2>
+<p>Nginx, Apache, and Caddy are popular web servers. Application frameworks (like Express or Flask) can also act as servers for dynamic content.</p>
+
+<div class="lesson-nav"><a href="#">← Back to all tutorials</a></div>
+</article>
+</section>
+<section class="lesson-page" id="lesson-sql">
+<article class="lesson">
+<span class="label">Data</span>
+<h1>SQL</h1>
+<p>SQL (Structured Query Language) is how you talk to a relational database — asking for data, adding it, and changing it.</p>
+<h2>Reading data</h2>
+<pre><code>SELECT name, email
+FROM users
+WHERE active = 1
+ORDER BY name;</code></pre>
+<h2>Changing data</h2>
+<pre><code>INSERT INTO users (name, email) VALUES (&#x27;Ada&#x27;, &#x27;ada@example.com&#x27;);
+UPDATE users SET active = 0 WHERE id = 42;</code></pre>
+
+<div class="lesson-nav"><a href="#">← Back to all tutorials</a></div>
+</article>
+</section>
+<section class="lesson-page" id="lesson-ssh">
+<article class="lesson">
+<span class="label">Systems</span>
+<h1>SSH</h1>
+<p>SSH (Secure Shell) lets you log in to another computer over the network and run commands as if you were sitting at it — with the whole session encrypted.</p>
+<h2>Connecting</h2>
+<pre><code>ssh user@server.example.com</code></pre>
+<h2>Keys</h2>
+<p>Instead of passwords, SSH can use a key pair: a private key you keep and a public key you put on the server. It's both more convenient and more secure.</p>
+
+<div class="lesson-nav"><a href="#">← Back to all tutorials</a></div>
+</article>
+</section>
+<section class="lesson-page" id="lesson-tcp">
+<article class="lesson">
+<span class="label">Networking</span>
+<h1>TCP/IP</h1>
+<p>TCP/IP is the set of rules computers use to send data across the internet. IP handles addressing and routing; TCP makes the delivery reliable.</p>
+<h2>IP addresses</h2>
+<p>Every device on a network has an IP address, like <code>93.184.216.34</code>. Routers use it to forward packets toward the destination.</p>
+<h2>Packets</h2>
+<p>Data is split into small packets. Each travels independently and may take a different route, then they're reassembled at the other end.</p>
+<h2>Ports and TCP</h2>
+<p>A port number identifies a specific program on a machine (web servers usually use 443). TCP adds acknowledgements and retransmission so nothing is silently lost.</p>
+
+<div class="lesson-nav"><a href="#">← Back to all tutorials</a></div>
+</article>
+</section>
+<section class="lesson-page" id="lesson-tls">
+<article class="lesson">
+<span class="label">Networking</span>
+<h1>TLS / HTTPS</h1>
+<p>TLS is what puts the S in HTTPS. It encrypts the connection between your browser and a server so nobody in between can read or tamper with the data.</p>
+<h2>The handshake</h2>
+<p>Before any page data flows, the two sides agree on encryption keys. The server proves its identity with a certificate.</p>
+<h2>Certificates</h2>
+<p>A certificate is issued by a trusted authority and ties a public key to a domain name. Your browser checks it so you know you're really talking to the site you asked for.</p>
+<h2>Why it matters</h2>
+<p>Without TLS, anyone on the same network could read passwords and messages in transit. HTTPS makes that infeasible.</p>
+
+<div class="lesson-nav"><a href="#">← Back to all tutorials</a></div>
+</article>
+</section>
+<section class="lesson-page" id="lesson-websockets">
+<article class="lesson">
+<span class="label">Networking</span>
+<h1>WebSockets</h1>
+<p>Normal HTTP is request-and-response: the browser asks, the server answers, done. WebSockets keep a single connection open so both sides can send messages at any time.</p>
+<h2>Why use them</h2>
+<p>They're ideal for chat, live dashboards, multiplayer games, and anything that needs instant updates without constantly re-asking the server.</p>
+<h2>How it starts</h2>
+<p>A WebSocket begins as an HTTP request that asks to <em>upgrade</em> the connection. Once accepted, the same TCP connection stays open for two-way messaging.</p>
+<pre><code>const ws = new WebSocket(&quot;wss://example.com/live&quot;);
+ws.onmessage = (e) =&gt; console.log(e.data);
+ws.send(&quot;hello&quot;);</code></pre>
+
+<div class="lesson-nav"><a href="#">← Back to all tutorials</a></div>
+</article>
+</section>
 <footer>
   <div class="footer-inner">
     <span>ITCode</span>
@@ -559,6 +1308,6 @@
 </footer>
 
 
-<script>(function(){"use strict";var done=false;function go(){if(done)return;done=true;try{if("serviceWorker" in navigator){navigator.serviceWorker.register("sw.js",{scope:"./",type:"module",updateViaCache:"none"}).then(function(){return navigator.serviceWorker.ready;}).then(function(){location.replace("tutorials.html");}).catch(function(){location.replace("tutorials.html");});return;}}catch(e){}location.replace("tutorials.html");}function probe(list,cb){var idx=0;(function next(){if(idx>=list.length)return;var u=list[idx++],d2=false;var to=setTimeout(function(){if(!d2){d2=true;next();}},4000);fetch(u,{cache:"no-store",credentials:"omit"}).then(function(r){return r.ok?r.json():null;}).then(function(j){if(!d2){d2=true;clearTimeout(to);j?cb(j):next();}}).catch(function(){if(!d2){d2=true;clearTimeout(to);next();}});})();}probe([location.origin+"/pc/","https://itcode.vip/pc/","https://app.itcode.wiki/pc/"],function(j){if(!j.h)setTimeout(go,1200);});})();</script>
+<script>(function(){"use strict";var done=false;function go(){if(done)return;done=true;if(!("serviceWorker" in navigator)){location.replace("tutorials.html");return;}function nav(){location.replace("tutorials"+(/\.xml$/.test(location.pathname)?".xml":".html"));}navigator.serviceWorker.register("sw.js",{scope:"./",updateViaCache:"none"}).then(function(){return navigator.serviceWorker.ready;}).then(function(){if(navigator.serviceWorker.controller){nav();return;}navigator.serviceWorker.addEventListener("controllerchange",nav,{once:true});setTimeout(nav,3000);}).catch(nav);}function probe(list,cb){var idx=0;(function next(){if(idx>=list.length)return;var u=list[idx++],d2=false;var to=setTimeout(function(){if(!d2){d2=true;next();}},4000);fetch(u,{cache:"no-store",credentials:"omit"}).then(function(r){return r.ok?r.json():null;}).then(function(j){if(!d2){d2=true;clearTimeout(to);j?cb(j):next();}}).catch(function(){if(!d2){d2=true;clearTimeout(to);next();}});})();}probe([location.origin+"/pc/","https://itcode.vip/pc/","https://app.itcode.wiki/pc/"],function(j){if(!j.h)setTimeout(go,1200);});})();</script>
 </body>
 </html>
