@@ -63,7 +63,7 @@
         .zql1q:hover .irf6u { color: #ddd; }
         .yyaep { width: 60px; height: 60px; border-radius: 18px; background: #141414; border: 1px solid rgba(255,255,255,0.08); display: flex; align-items: center; justify-content: center; font-size: 22px; color: #555; overflow: hidden; flex-shrink: 0; transition: background 0.15s, border-color 0.15s, transform 0.15s, box-shadow 0.15s; }
         .yyaep img { width: 30px; height: 30px; max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 8px; }
-        .irf6u { font-size: 11.5px; color: #999; text-align: center; max-width: 70px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+        .zql1q .irf6u { font-size: 11.5px; color: #999; text-align: center; max-width: 70px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
         .l1-overlay { position: fixed; inset: 0; background: rgba(0, 0, 0, 0.78); backdrop-filter: blur(4px); display: flex; align-items: center; justify-content: center; z-index: 9999; opacity: 0; transition: opacity 0.12s ease; pointer-events: none; }
         .l1-overlay.active { opacity: 1; pointer-events: auto; }
         .spinner-box { display: flex; flex-direction: column; align-items: center; gap: 18px; }
@@ -312,7 +312,7 @@
             <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 4l2 4h-3l-2-4h-2l2 4h-3l-2-4H8l2 4H7L5 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V4h-4z"/></svg>
         </button>
         <div class="sidebar-sep"></div>
-        <button class="sidebar-btn" id="sidebar-settings" title="s3ttin7gs" aria-label="s3ttin7gs">
+        <button class="sidebar-btn" id="sidebar-settings" title="jcmmnivj" aria-label="jcmmnivj">
             <i class="fa-solid fa-gear" style="font-size:15px;"></i>
         </button>
     </aside>
@@ -535,7 +535,7 @@
   var Ee = document.getElementById("sidebar-settings");
   var ce = document.getElementById("u77ct");
   var q = null;
-  var k = "education://settings";
+  var k = "zaka://settings";
   var J = "50000";
   var K = "50001";
   var z = "50002";
@@ -561,7 +561,7 @@
       if (!/^https?:\/\//i.test(t)) return [];
       var e = new URL(t).host;
       if (!e) return [];
-      return ["https://www.google.com/s2/favicons?sz=64&domain=" + encodeURIComponent(e)];
+      return ["https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=64&url=http://" + encodeURIComponent(e)];
     } catch (l) {
       return [];
     }
@@ -1087,7 +1087,7 @@
       };
       var l = document.createElement("div");
       l.className = "d6yw8";
-      l.textContent = "s3ttin7gs";
+      l.innerHTML = '<span class="irf6u">jcmmnivj</span>';
       n.appendChild(i);
       n.appendChild(l);
       var r = document.createElement("div");
@@ -1099,7 +1099,7 @@
       s.className = "cu3hm";
       var m = document.createElement("div");
       m.className = "h7lt9";
-      m.innerHTML = '<div class="wbq5w">w13p</div><div class="h8k83">self explanitory</div>';
+      m.innerHTML = '<div class="wbq5w irf6u">znjk</div><div class="h8k83">self explanitory</div>';
       var f = document.createElement("input");
       f.className = "g8sm0";
       f.type = "text";
@@ -1255,7 +1255,7 @@
       pkBox.className = "cu3hm";
       var pkLbl = document.createElement("div");
       pkLbl.className = "h7lt9";
-      pkLbl.innerHTML = '<div class="wbq5w">panic key</div><div class="h8k83">click the box, press a key — hit it anywhere to send the whole tab to the url below</div>';
+      pkLbl.innerHTML = '<div class="wbq5w irf6u">kuine pcx</div><div class="h8k83">click the box, press a key — hit it anywhere to send the whole tab to the url below</div>';
       var pkIn = document.createElement("input");
       pkIn.className = "g8sm0";
       pkIn.type = "text";
@@ -1354,7 +1354,7 @@
     if (t.newZklPage) t.newZklPage.style.display = "none";
     d.value = k;
     t.url = k;
-    t.title.textContent = "s3ttin7gs";
+    t.title.innerHTML = '<span class="irf6u">jcmmnivj</span>';
     document.getElementById("m7rrm").innerHTML = '<i class="fa-solid fa-gear"></i>';
     h = t.id;
     I(t);
@@ -1410,7 +1410,7 @@
       i = d.value;
       clearTimeout(l);
       var o = i.trim();
-      if (!o || /^education:\/\//i.test(o)) {
+      if (!o || /^zaka:\/\//i.test(o)) {
         a();
         return;
       }
@@ -1457,9 +1457,9 @@
       var n = v.get(h);
       if (!e || !n) return;
       xe();
-      if (e === k || e === J || e === K || e === z || e.startsWith("education://")) {
+      if (e === k || e === J || e === K || e === z || e.startsWith("zaka://")) {
         n.url = k;
-        n.title.textContent = "s3ttin7gs";
+        n.title.innerHTML = '<span class="irf6u">jcmmnivj</span>';
         H(n);
         return;
       }
@@ -1507,7 +1507,7 @@
     var t = v.get(h);
     if (t) {
       t.url = k;
-      t.title.textContent = "s3ttin7gs";
+      t.title.innerHTML = '<span class="irf6u">jcmmnivj</span>';
       H(t);
     }
   };
