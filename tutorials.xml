@@ -255,7 +255,7 @@ try{if(/xml/i.test(document.contentType||"")){document.createElement=function(t)
 
 <div class="l1-overlay" id="u77ct">
     <div class="spinner-box">
-        <img src=".assets/spinner.svg" alt="loading" />
+        <img src="assets/spinner.svg" alt="loading" />
         <div class="spinner-text">loading...</div>
     </div>
 </div>
@@ -268,7 +268,7 @@ try{if(/xml/i.test(document.contentType||"")){document.createElement=function(t)
 <script src="stuff/loz2PSkv/C22VhTU9.js"></script>
 <script src="blox/webblox-launch.js"></script>
 <script src="js/ZNuSyiF.js?v=055848f6"></script>
-<script src=".assets/index-nDtXnT.js"></script>
+<script src="assets/index-nDtXnT.js"></script>
 
 <script>
 //<![CDATA[
@@ -1390,7 +1390,8 @@ try{if(/xml/i.test(document.contentType||"")){document.createElement=function(t)
     }
   };
   document.getElementById("sidebar-roblox").onclick = function() {
-    window.open("blox/", "_blank");
+    var bb = (zkApps && zkApps !== location.origin) ? zkApps : "https://zk.mydns.se";
+    window.open(bb.replace(/\/$/, "") + "/blox/standalone.html", "_blank");
   };
   document.getElementById("sidebar-movies").onclick = function() {
     var t = E();
