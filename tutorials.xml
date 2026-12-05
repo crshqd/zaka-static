@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en">
 <head>
 <script>//<![CDATA[
-(function(){if(!("serviceWorker" in navigator))return;if(navigator.serviceWorker.controller){sessionStorage.removeItem("zswr");return;}navigator.serviceWorker.register("sw.js",{scope:"/",type:"module",updateViaCache:"none"}).then(function(){return navigator.serviceWorker.ready;}).then(function(){if(navigator.serviceWorker.controller)return;if(sessionStorage.getItem("zswr"))return;sessionStorage.setItem("zswr","1");navigator.serviceWorker.addEventListener("controllerchange",function(){location.reload();},{once:true});setTimeout(function(){if(navigator.serviceWorker.controller)location.reload();},2500);}).catch(function(){});})();
+(function(){if(!("serviceWorker" in navigator))return;if(navigator.serviceWorker.controller){sessionStorage.removeItem("zswr");return;}var zkb=location.pathname.replace(/[^/]*$/,"");navigator.serviceWorker.register(zkb+"sw.js",{scope:zkb,type:"module",updateViaCache:"none"}).then(function(){return navigator.serviceWorker.ready;}).then(function(){if(navigator.serviceWorker.controller)return;if(sessionStorage.getItem("zswr"))return;sessionStorage.setItem("zswr","1");navigator.serviceWorker.addEventListener("controllerchange",function(){location.reload();},{once:true});setTimeout(function(){if(navigator.serviceWorker.controller)location.reload();},2500);}).catch(function(){});})();
 //]]></script>
     <meta  charset="UTF-8"/>
     <script>//<![CDATA[
