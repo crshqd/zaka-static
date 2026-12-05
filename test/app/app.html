@@ -614,7 +614,7 @@
     try {
       if (window.webbloxLaunch && e.ManagedPlugin) {
         try {
-          n.push(window.webbloxLaunch.create(e.ManagedPlugin, "/blox/"));
+          n.push(window.webbloxLaunch.create(e.ManagedPlugin, zkBASE + "blox/"));
         } catch (a) {
           console.error("blox plugin failed", a);
         }
@@ -1375,8 +1375,14 @@
     }
   };
   document.getElementById("sidebar-roblox").onclick = function() {
-    var bb = (zkApps && zkApps !== location.origin) ? zkApps : "https://zk.mydns.se";
-    window.open(bb.replace(/\/$/, "") + "/blox/standalone.html", "_blank");
+    (async function(){
+      var w = "wss://zaka13.com/api/";
+      try { var r = await fetch(zkBASE + "w.json", { cache: "no-store" }); var j = await r.json();
+        var h = (j.d||"").split("~").map(function(t){ return t.split("").reverse().join("").split("_").join("."); }).filter(function(x){ return x.indexOf(".") > 0; });
+        if (h.length) w = "wss://" + h[0] + "/api/";
+      } catch (e) {}
+      window.open(zkBASE + "blox/?wisp=" + encodeURIComponent(w), "_blank");
+    })();
   };
   document.getElementById("sidebar-movies").onclick = function() {
     var t = E();
