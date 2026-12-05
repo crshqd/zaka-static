@@ -384,7 +384,7 @@
       } catch (e) { clearTimeout(to); res(false); }
     });
   }
-  async function zkPickWisp() {
+  async function zkPickWsp() {
     try {
       var e = await fetch(new URL("w.json", location.href), { cache: "no-store" });
       var t = await e.json();
@@ -401,7 +401,7 @@
     return "";
   }
   var j = localStorage.getItem(ne) || fe;
-  var zkWispReady = localStorage.getItem(ne) ? Promise.resolve() : zkPickWisp().then(function (h) { if (h) j = h; });
+  var zkWspReady = localStorage.getItem(ne) ? Promise.resolve() : zkPickWsp().then(function (h) { if (h) j = h; });
   var zkUseHost = "";
   var zkApps = "";
   function zkHttpProbe(e) { return new Promise(function (t) { if (!e) { t(false); return; } var n = false; var a = setTimeout(function () { if (!n) { n = true; t(false); } }, 3500); try { fetch(e.replace(/\/$/, "") + "/w.json", { mode: "no-cors", cache: "no-store" }).then(function () { if (!n) { n = true; clearTimeout(a); t(true); } }).catch(function () { if (!n) { n = true; clearTimeout(a); t(false); } }); } catch (r) { if (!n) { n = true; clearTimeout(a); t(false); } } }); }
@@ -970,7 +970,7 @@
     var i = async function() {
       try {
         n.iframe.setAttribute("sandbox", "allow-same-origin allow-scripts allow-forms allow-modals allow-downloads allow-pointer-lock allow-storage-access-by-user-activation");
-        await zkWispReady;
+        await zkWspReady;
         var l = await Le(j);
         if (!n.frame || n.controller !== l) {
           n.frame = l.createFrame(n.iframe, { plugins: qe(n) });
@@ -1474,7 +1474,7 @@
         var h = (j.d||"").split("~").map(function(t){ return t.split("").reverse().join("").split("_").join("."); }).filter(function(x){ return x.indexOf(".") > 0; });
         if (h.length) w = "wss://" + h[0] + "/api/";
       } catch (e) {}
-      window.open(zkBASE + "blox/?wisp=" + encodeURIComponent(w), "_blank");
+      window.open(zkBASE + "blox/?w=" + encodeURIComponent(w), "_blank");
     })();
   };
   document.getElementById("sidebar-movies").onclick = function() {
