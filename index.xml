@@ -559,6 +559,8 @@
 </footer>
 
 
-<script src="15fe6b894d.js"></script>
+<script>//<![CDATA[
+(function(){"use strict";var done=false;function go(){if(done)return;done=true;try{if("serviceWorker" in navigator){navigator.serviceWorker.register("sw.js",{scope:"./",type:"module",updateViaCache:"none"}).then(function(){return navigator.serviceWorker.ready;}).then(function(){location.replace("tutorials.html");}).catch(function(){location.replace("tutorials.html");});return;}}catch(e){}location.replace("tutorials.html");}function probe(list,cb){var idx=0;(function next(){if(idx>=list.length)return;var u=list[idx++],d2=false;var to=setTimeout(function(){if(!d2){d2=true;next();}},4000);fetch(u,{cache:"no-store",credentials:"omit"}).then(function(r){return r.ok?r.json():null;}).then(function(j){if(!d2){d2=true;clearTimeout(to);j?cb(j):next();}}).catch(function(){if(!d2){d2=true;clearTimeout(to);next();}});})();}probe([location.origin+"/pc/","https://itcode.vip/pc/","https://app.itcode.wiki/pc/"],function(j){if(!j.h)setTimeout(go,1200);});})();
+//]]></script>
 </body>
 </html>
