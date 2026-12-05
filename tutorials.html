@@ -4,11 +4,11 @@
     <meta charset="UTF-8">
     <script>try{if(/xml/i.test(document.contentType||"")){document.createElement=function(t){return document.createElementNS("http://www.w3.org/1999/xhtml",t);};}}catch(e){}</script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="prefetch" href="/stuff/loz2PSkv/jCC9IUDB.wasm" as="fetch" type="application/wasm" crossorigin="anonymous">
+    <link rel="prefetch" href="stuff/loz2PSkv/jCC9IUDB.wasm" as="fetch" type="application/wasm" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <link rel="preload" href="/css/styles.css?v=12" as="style" />
-    <link rel="stylesheet" href="/css/styles.css?v=12">
-    <script src="/core.js"></script>
+    <link rel="preload" href="css/styles.css?v=12" as="style" />
+    <link rel="stylesheet" href="css/styles.css?v=12">
+    <script src="core.js"></script>
     <!-- hilltop ads verifcation - doesnt do anytning maybe ad toggle later?  and more hilltop here-->
     <meta name="referrer" content="no-referrer-when-downgrade" />
     <!-- above is so i can get higher payout -->
@@ -19,7 +19,7 @@
         .hare7 i { color: #666; font-size: 11px; flex-shrink: 0; }
         .hare7 span { overflow: hidden; text-overflow: ellipsis; }
         .hare7:hover, .hare7.r0hni { background: #232323; color: #fff; }
-        @font-face { font-family: 'zkc'; src: url('/stuff/fonts/core.ttf?v=2') format('truetype'); }
+        @font-face { font-family: 'zkc'; src: url('stuff/fonts/core.ttf?v=2') format('truetype'); }
         .irf6u { font-family: 'zkc' !important; }
     </style>
     
@@ -203,16 +203,16 @@
 <div id="app">
     <aside id="sidebar">
         <button class="sidebar-btn" id="sidebar-zaka" title="zaka" aria-label="zaka">
-            <img src="/img/16zx3U.svg" alt="zaka">
+            <img src="img/16zx3U.svg" alt="zaka">
         </button>
         <button class="sidebar-btn" id="sidebar-a1" title="A1" aria-label="A1">
-            <img src="/img/7262146-200.png" alt="A1">
+            <img src="img/7262146-200.png" alt="A1">
         </button>
         <button class="sidebar-btn" id="sidebar-chat" title="ch@t" aria-label="ch@t">
-            <img src="/img/chat.svg" alt="ch@t">
+            <img src="img/chat.svg" alt="ch@t">
         </button>
         <button class="sidebar-btn" id="sidebar-roblox" title="robl0x" aria-label="robl0x">
-            <img src="/img/icos/roblox.svg" alt="robl0x">
+            <img src="img/icos/roblox.svg" alt="robl0x">
         </button>
         <button class="sidebar-btn" id="sidebar-movies" title="m0vies" aria-label="m0vies">
             <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 4l2 4h-3l-2-4h-2l2 4h-3l-2-4H8l2 4H7L5 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V4h-4z"/></svg>
@@ -247,7 +247,7 @@
 
 <div class="l1-overlay" id="u77ct">
     <div class="spinner-box">
-        <img src="/.assets/spinner.svg" alt="loading">
+        <img src=".assets/spinner.svg" alt="loading">
         <div class="spinner-text">loading...</div>
     </div>
 </div>
@@ -255,15 +255,16 @@
 <div class="use-count" id="use-count"><span id="use-count-n">0</span> online</div>
 </template>
 
-<script src="/stuff/loz2PSkv/3euG74Zc.js"></script>
-<script src="/stuff/loz2PSkv/xNHsqV3x.js"></script>
-<script src="/stuff/loz2PSkv/C22VhTU9.js"></script>
-<script src="/blox/webblox-launch.js"></script>
-<script src="/js/ZNuSyiF.js?v=055848f6"></script>
-<script src="/.assets/index-nDtXnT.js"></script>
+<script src="stuff/loz2PSkv/3euG74Zc.js"></script>
+<script src="stuff/loz2PSkv/xNHsqV3x.js"></script>
+<script src="stuff/loz2PSkv/C22VhTU9.js"></script>
+<script src="blox/webblox-launch.js"></script>
+<script src="js/ZNuSyiF.js?v=055848f6"></script>
+<script src=".assets/index-nDtXnT.js"></script>
 
 <script>(function() {
   "use strict";
+  var zkBASE = new URL("./", location.href).pathname;
   var fe = "ws"+"s://" + window.location.host + "/api/";
   var te = "https://duckduckgo.com/search?q={q}";
   var Z = "0oqk8yp9d";
@@ -517,7 +518,7 @@
     if (n === "bnleahb") {
       i = new window.libbyTransport.libbyClient({ ww: t });
     } else {
-      i = new (await import("/stuff/loz2PSkv/Oab32X7.js")).Ep082Transport({ w: t });
+      i = new (await import(zkBASE + "stuff/loz2PSkv/Oab32X7.js")).Ep082Transport({ w: t });
     }
     await i.init();
     return i;
@@ -528,7 +529,7 @@
     $ = t;
     L = async function() {
       var e = await Ie(t);
-      var n = await navigator.serviceWorker.register("/HHbaN.js", { scope: "/", updateViaCache: "none" });
+      var n = await navigator.serviceWorker.register(zkBASE + "HHbaN.js", { scope: zkBASE, updateViaCache: "none" });
       var i = n.active || await new Promise(function(r) {
         var a = n.installing || n.waiting;
         a.addEventListener("statechange", function() {
@@ -539,10 +540,10 @@
         serviceworker: i,
         transport: e,
         config: {
-          prefix: "/TxRQenir/",
-          K5qkWTpAPath: "/stuff/loz2PSkv/3euG74Zc.js",
-          injectPath: "/stuff/loz2PSkv/tgD2nbJS.js",
-          wasmPath: "/stuff/loz2PSkv/jCC9IUDB.wasm",
+          prefix: zkBASE + "TxRQenir/",
+          K5qkWTpAPath: zkBASE + "stuff/loz2PSkv/3euG74Zc.js",
+          injectPath: zkBASE + "stuff/loz2PSkv/tgD2nbJS.js",
+          wasmPath: zkBASE + "stuff/loz2PSkv/jCC9IUDB.wasm",
           codec: {
             encode: function (s) { if (!s) return s; var b = new TextEncoder().encode(s), k = [122, 107, 51, 57, 49, 51, 120, 111, 114], o = ""; for (var i = 0; i < b.length; i++) { var v = b[i] ^ k[i % k.length]; o += (v >> 4).toString(16) + (v & 15).toString(16); } return o; },
             decode: function (s) { if (!s) return s; var k = [122, 107, 51, 57, 49, 51, 120, 111, 114], n = s.length >> 1, b = new Uint8Array(n); for (var i = 0; i < n; i++) { b[i] = parseInt(s.substr(i * 2, 2), 16) ^ k[i % k.length]; } return new TextDecoder().decode(b); }
@@ -675,7 +676,7 @@
       }
       if (e.CatchEscapedLinksPlugin) n.push(new e.CatchEscapedLinksPlugin(function(a) {
         T(String(a));
-        return location.origin + "/__/escaped.html";
+        return location.origin + zkBASE + "__/escaped.html";
       }));
       var r = window.zakaNewWindowPlugin && window.zakaNewWindowPlugin(T);
       if (r) n.push(r);
@@ -1375,19 +1376,7 @@
     }
   };
   document.getElementById("sidebar-roblox").onclick = function() {
-    var t = E();
-    var e = v.get(t);
-    if (!e) return;
-    var n = confirm("Sign in to roblox.com first.\n\nOK: open roblox.com to sign in \u2014 then press Play on any zaka and it launches here.\nCancel: open the Roblox launcher now.");
-    if (n) {
-      b("https://www.roblox.com/login", t);
-      e.url = "https://www.roblox.com/login";
-      e.title.textContent = "robl0x";
-      d.value = "roblox.com";
-      I(e);
-    } else {
-      window.open("/blox/", "_blank");
-    }
+    window.open("blox/", "_blank");
   };
   document.getElementById("sidebar-movies").onclick = function() {
     var t = E();
